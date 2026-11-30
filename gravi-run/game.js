@@ -6,12 +6,14 @@
   E.addStrings({
     en: {
       tagline: 'Flip gravity · Dodge everything',
-      howto: '<b>Tap</b>, <b>click</b> or press <b>Space</b> to flip gravity.<br>Dodge the red hazards and grab the gems.',
+      howto: 'Press <b>Space</b> or <b>click</b> to flip gravity.<br>Dodge the red hazards and grab the gems.',
+      howtoTouch: '<b>Tap</b> the screen to flip gravity.<br>Dodge the red hazards and grab the gems.',
       gems: 'gems',
     },
     tr: {
       tagline: 'Yerçekimini çevir · Engellerden kaç',
-      howto: '<b>Dokun</b>, <b>tıkla</b> ya da <b>Boşluk</b> tuşuna bas: yerçekimi ters döner.<br>Kırmızı engellerden kaç, elmasları topla.',
+      howto: '<b>Boşluk</b> tuşuna bas ya da <b>tıkla</b>: yerçekimi ters döner.<br>Kırmızı engellerden kaç, elmasları topla.',
+      howtoTouch: 'Ekrana <b>dokun</b>: yerçekimi ters döner.<br>Kırmızı engellerden kaç, elmasları topla.',
       gems: 'elmas',
     },
   });

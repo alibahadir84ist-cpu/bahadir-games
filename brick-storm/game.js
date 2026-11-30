@@ -6,14 +6,18 @@
   E.addStrings({
     en: {
       tagline: 'Break every brick',
-      howto: 'Move the paddle with the <b>mouse</b>, your <b>finger</b> or <b>← →</b>. <b>Tap</b> or press <b>Space</b> to launch.<br>Catch the falling capsules for power-ups.',
-      level: 'Level', levelDone: 'Level {n} complete!', nextLevel: 'NEXT LEVEL', tapLaunch: 'Tap / Space to launch',
+      howto: 'Move the paddle with the <b>mouse</b> or <b>← →</b>. <b>Click</b> or press <b>Space</b> to launch.<br>Catch the falling capsules for power-ups.',
+      howtoTouch: '<b>Drag your finger</b> to move the paddle. <b>Tap</b> to launch.<br>Catch the falling capsules for power-ups.',
+      level: 'Level', levelDone: 'Level {n} complete!', nextLevel: 'NEXT LEVEL',
+      tapLaunch: 'Click / Space to launch', tapLaunchTouch: 'Tap to launch',
       bonus: 'Level bonus',
     },
     tr: {
       tagline: 'Bütün tuğlaları kır',
-      howto: 'Raketi <b>fare</b>, <b>parmak</b> ya da <b>← →</b> ile oynat. Topu atmak için <b>dokun</b> ya da <b>Boşluk</b>.<br>Güç kazanmak için düşen kapsülleri yakala.',
-      level: 'Seviye', levelDone: '{n}. seviye tamam!', nextLevel: 'SONRAKİ SEVİYE', tapLaunch: 'Atmak için dokun / Boşluk',
+      howto: 'Raketi <b>fare</b> ya da <b>← →</b> ile oynat. Topu atmak için <b>tıkla</b> ya da <b>Boşluk</b>.<br>Güç kazanmak için düşen kapsülleri yakala.',
+      howtoTouch: 'Raketi <b>parmağını sürükleyerek</b> oynat. Topu atmak için <b>dokun</b>.<br>Güç kazanmak için düşen kapsülleri yakala.',
+      level: 'Seviye', levelDone: '{n}. seviye tamam!', nextLevel: 'SONRAKİ SEVİYE',
+      tapLaunch: 'Atmak için tıkla / Boşluk', tapLaunchTouch: 'Atmak için dokun',
       bonus: 'Seviye bonusu',
     },
   });
@@ -581,7 +585,7 @@
       ctx.fillStyle = '#ffffff';
       ctx.font = `800 30px ${E.FONT}`;
       ctx.textAlign = 'center';
-      ctx.fillText(E.t('tapLaunch'), AW / 2, PAD_Y - 120);
+      ctx.fillText(E.tc('tapLaunch'), AW / 2, PAD_Y - 120);
       ctx.restore();
     }
     let ey = PAD_Y + 60;

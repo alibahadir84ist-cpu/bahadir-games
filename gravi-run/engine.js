@@ -15,8 +15,6 @@
   const params = (() => {
     try { return new URLSearchParams(window.location.search); } catch (e) { return { get: () => null }; }
   })();
-  E.debug = params.get('debug') === '1';
-  const log = (...a) => { if (E.debug) console.log('[engine]', ...a); };
 
   // ------------------------------------------------------------------ utils
   E.rand = (a, b) => a + Math.random() * (b - a);
@@ -71,6 +69,9 @@
     if (vars) s = String(s).replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? vars[k] : m));
     return s;
   };
+  const hasString = (key) => (strings[E.lang] && strings[E.lang][key] != null) || strings.en[key] != null;
+  // Device-aware text: uses `<key>Touch` on touch devices when the game defines it.
+  E.tc = (key, vars) => E.t(E.touchUI && hasString(key + 'Touch') ? key + 'Touch' : key, vars);
 
   // ---------------------------------------------------------------- storage
   // localStorage can throw (incognito, sandboxed iframes) - always fall back to memory.
@@ -346,7 +347,7 @@
     call(name) {
       const s = this.sdk;
       if (!s || typeof s[name] !== 'function') return undefined;
-      try { log('sdk', name); return s[name](); } catch (e) { return undefined; }
+      try { return s[name](); } catch (e) { return undefined; }
     },
     init() {
       return new Promise((resolve) => {
@@ -384,6 +385,10 @@
   E.keys = {};
   E.pointer = { x: 0, y: 0, down: false, id: null, type: 'mouse' };
   E.isTouch = 'ontouchstart' in window || (navigator.maxTouchPoints || 0) > 0;
+  // Which control scheme to show. Phones and tablets report a coarse pointer;
+  // touch-screen laptops keep a fine (mouse) pointer and get desktop instructions.
+  const mq = (q) => { try { return window.matchMedia(q).matches; } catch (e) { return false; } };
+  E.touchUI = mq('(pointer: coarse)') || (E.isTouch && !mq('(hover: hover)'));
   E.sx = 0; E.sy = 0; // current screen-shake offset (logical px)
 
   function resize() {
@@ -406,6 +411,8 @@
 
   function onPointerDown(e) {
     A.unlock();
+    if (e.pointerType === 'touch' || e.pointerType === 'pen') E.touchUI = true;
+    else if (e.pointerType === 'mouse') E.touchUI = false;
     if (!E.inputEnabled) return;
     if (E.pointer.down && e.pointerId !== E.pointer.id) return; // ignore extra fingers
     const p = toLogical(e);
@@ -623,7 +630,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:v
     E.ui.show({
       title: cfg.title,
       subtitle: E.t('tagline'),
-      html: E.t('howto'),
+      html: E.tc('howto'),
       stats: best > 0 ? [{ label: E.t('best'), value: best, minor: true }] : null,
       buttons: [{ label: E.t('play'), action: () => E.startGame() }],
     });

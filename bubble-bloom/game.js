@@ -6,12 +6,14 @@
   E.addStrings({
     en: {
       tagline: 'Aim · Match 3 · Pop!',
-      howto: '<b>Aim</b> and <b>click</b> to shoot (on touch: drag and release, or <b>← →</b> + <b>Space</b>).<br>Match <b>3 or more</b> of a color. Tap the small bubble to swap. Keep them above the line!',
+      howto: '<b>Aim</b> with the <b>mouse</b> and <b>click</b> to shoot (or <b>← →</b> + <b>Space</b>).<br>Match <b>3 or more</b> of a color. Click the small bubble or press <b>X</b> to swap. Keep them above the line!',
+      howtoTouch: '<b>Drag</b> to aim and <b>release</b> to shoot.<br>Match <b>3 or more</b> of a color. Tap the small bubble to swap. Keep them above the line!',
       perfect: 'Perfect!', drop: 'Drop!', newRow: 'New row!',
     },
     tr: {
       tagline: 'Nişan al · 3 eşleştir · Patlat!',
-      howto: 'Nişan al ve <b>tıkla</b> (dokunmatikte sürükle bırak, ya da <b>← →</b> + <b>Boşluk</b>).<br>Aynı renkten <b>3 veya daha fazla</b> balonu birleştir. Değiştirmek için küçük balona dokun. Balonlar çizgiye ulaşmasın!',
+      howto: '<b>Fareyle</b> nişan al, <b>tıklayıp</b> fırlat (ya da <b>← →</b> + <b>Boşluk</b>).<br>Aynı renkten <b>3 veya daha fazla</b> balonu birleştir. Değiştirmek için küçük balona tıkla ya da <b>X</b>\'e bas. Balonlar çizgiye ulaşmasın!',
+      howtoTouch: 'Nişan almak için <b>sürükle</b>, fırlatmak için <b>bırak</b>.<br>Aynı renkten <b>3 veya daha fazla</b> balonu birleştir. Değiştirmek için küçük balona dokun. Balonlar çizgiye ulaşmasın!',
       perfect: 'Kusursuz!', drop: 'Düştü!', newRow: 'Yeni sıra!',
     },
   });

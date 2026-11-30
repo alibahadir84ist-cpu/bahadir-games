@@ -6,13 +6,15 @@
   E.addStrings({
     en: {
       tagline: 'Fit the blocks · Clear the lines',
-      howto: 'Drag the pieces onto the board.<br>Fill a whole <b>row</b> or <b>column</b> to clear it. No room left = game over.',
+      howto: 'Drag the pieces onto the board with the <b>mouse</b>.<br>Fill a whole <b>row</b> or <b>column</b> to clear it. No room left = game over.',
+      howtoTouch: 'Drag the pieces onto the board with your <b>finger</b>.<br>Fill a whole <b>row</b> or <b>column</b> to clear it. No room left = game over.',
       noSpace: 'No room left!',
       great: 'Great!', amazing: 'Amazing!', unreal: 'Unreal!', perfect: 'Perfect clear!', combo: 'Combo x{n}',
     },
     tr: {
       tagline: 'Blokları yerleştir · Çizgileri temizle',
-      howto: 'Parçaları sürükleyip tahtaya bırak.<br>Bir <b>satırı</b> ya da <b>sütunu</b> doldurunca patlar. Yer kalmazsa oyun biter.',
+      howto: 'Parçaları <b>fareyle</b> sürükleyip tahtaya bırak.<br>Bir <b>satırı</b> ya da <b>sütunu</b> doldurunca patlar. Yer kalmazsa oyun biter.',
+      howtoTouch: 'Parçaları <b>parmağınla</b> sürükleyip tahtaya bırak.<br>Bir <b>satırı</b> ya da <b>sütunu</b> doldurunca patlar. Yer kalmazsa oyun biter.',
       noSpace: 'Yer kalmadı!',
       great: 'Harika!', amazing: 'Muhteşem!', unreal: 'İnanılmaz!', perfect: 'Tertemiz!', combo: 'Kombo x{n}',
     },

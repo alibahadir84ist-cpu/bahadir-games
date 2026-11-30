@@ -6,7 +6,8 @@
   E.addStrings({
     en: {
       tagline: 'Defend the planet · Survive the waves',
-      howto: '<b>Aim</b> with the mouse or by dragging your finger (or <b>← →</b>). The cannon fires on its own.<br>Keep meteors off the shield and pick an upgrade after every wave.',
+      howto: '<b>Aim</b> with the <b>mouse</b> or <b>← →</b>. The cannon fires on its own.<br>Keep meteors off the shield and pick an upgrade after every wave.',
+      howtoTouch: '<b>Drag your finger</b> to aim. The cannon fires on its own.<br>Keep meteors off the shield and pick an upgrade after every wave.',
       wave: 'Wave', waveCleared: 'Wave {n} cleared!', chooseUpgrade: 'Choose an upgrade',
       u_rapid: 'Rapid Fire', d_rapid: 'Fire rate +25%',
       u_power: 'Heavy Rounds', d_power: 'Damage +1',
@@ -19,7 +20,8 @@
     },
     tr: {
       tagline: 'Gezegeni koru · Dalgaları atlat',
-      howto: 'Fareyle ya da parmağını sürükleyerek <b>nişan al</b> (veya <b>← →</b>). Top kendi kendine ateş eder.<br>Göktaşlarını kalkandan uzak tut, her dalgadan sonra bir güçlendirme seç.',
+      howto: '<b>Fareyle</b> ya da <b>← →</b> ile nişan al. Top kendi kendine ateş eder.<br>Göktaşlarını kalkandan uzak tut, her dalgadan sonra bir güçlendirme seç.',
+      howtoTouch: '<b>Parmağını sürükleyerek</b> nişan al. Top kendi kendine ateş eder.<br>Göktaşlarını kalkandan uzak tut, her dalgadan sonra bir güçlendirme seç.',
       wave: 'Dalga', waveCleared: '{n}. dalga temizlendi!', chooseUpgrade: 'Bir güçlendirme seç',
       u_rapid: 'Seri Atış', d_rapid: 'Atış hızı +%25',
       u_power: 'Ağır Mermi', d_power: 'Hasar +1',
