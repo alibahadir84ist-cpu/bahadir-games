@@ -10,9 +10,24 @@ HTML5 browser games by Bahadır games
 | **Bubble Bloom** | Pop next to a flower and it blooms, painting its neighbors for chain pops. |
 
 Each game folder (`gravi-run/`, `blokzen/`, …) is a self-contained build: `index.html`, `engine.js`, `game.js`.
-Zip a folder to upload it to Poki for Developers.
 
-- Poki SDK v2 is loaded in every `index.html`; the shared engine wraps it (loading, gameplay start/stop, commercial breaks, audio muted during ads). Without the SDK the games still run.
+## Portals
+
+| Portal | Games |
+| --- | --- |
+| Poki | Orbit Guard, Gravi Run |
+| CrazyGames | Blokzen, Brick Storm, Bubble Bloom |
+
+The shared engine talks to whichever SDK the page loads (Poki SDK v2 or CrazyGames SDK v3): loading events, gameplay start/stop, midgame ads with audio muted while an ad plays, CrazyGames `muteAudio` and happy time. Without an SDK (or on a domain where the CrazyGames SDK is disabled) the games simply run without ads.
+
+Build upload-ready zips into `dist/`:
+
+```
+python3 tools/build.py                         # each game for the SDK its index.html loads
+python3 tools/build.py poki blokzen            # or force a portal
+```
+
+## Features
 - Languages: English, Turkish, Spanish, Portuguese, German, French, Italian, Polish, Russian (browser language, or `?lang=xx`).
 - Controls and instructions adapt to touch or mouse/keyboard.
 

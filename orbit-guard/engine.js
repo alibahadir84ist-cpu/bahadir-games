@@ -198,7 +198,8 @@
   // ------------------------------------------------------------------ audio
   const A = (E.audio = {
     ctx: null, master: null, sfx: null, mus: null, noiseBuf: null,
-    muted: false, adPaused: false, hidden: false,
+    muted: false, portalMuted: false, adPaused: false, hidden: false,
+    silent() { return this.muted || this.portalMuted; },
     init() {
       if (this.ctx) return;
       const AC = window.AudioContext || window.webkitAudioContext;
@@ -206,7 +207,7 @@
       try {
         const c = (this.ctx = new AC());
         this.master = c.createGain();
-        this.master.gain.value = this.muted ? 0 : 0.9;
+        this.master.gain.value = this.silent() ? 0 : 0.9;
         this.master.connect(c.destination);
         this.sfx = c.createGain(); this.sfx.gain.value = 0.85; this.sfx.connect(this.master);
         this.mus = c.createGain(); this.mus.gain.value = 0.38; this.mus.connect(this.master);
@@ -228,13 +229,21 @@
       if (run && c.state === 'suspended') c.resume().catch(() => {});
       if (!run && c.state === 'running') c.suspend().catch(() => {});
     },
+    applyGain() {
+      if (this.master) this.master.gain.setTargetAtTime(this.silent() ? 0 : 0.9, this.ctx.currentTime, 0.02);
+      updateSoundBtn();
+    },
     setMuted(m) {
       this.muted = !!m;
       E.store.set('muted', this.muted);
-      if (this.master) this.master.gain.setTargetAtTime(this.muted ? 0 : 0.9, this.ctx.currentTime, 0.02);
-      updateSoundBtn();
+      this.applyGain();
     },
-    ready() { return !!this.ctx && this.ctx.state === 'running' && !this.muted; },
+    // The portal can force audio off (CrazyGames "muteAudio" setting).
+    setPortalMuted(m) {
+      this.portalMuted = !!m;
+      this.applyGain();
+    },
+    ready() { return !!this.ctx && this.ctx.state === 'running' && !this.silent(); },
     tone(o) {
       if (!this.ready()) return;
       const c = this.ctx;
@@ -312,7 +321,7 @@
       const spb = 60 / s.bpm / 4;
       if (this.next < c.currentTime - 0.05) this.next = c.currentTime + 0.05;
       while (this.next < c.currentTime + 0.14) {
-        if (c.state === 'running' && !A.muted) {
+        if (c.state === 'running' && !A.silent()) {
           for (const tr of s.tracks) {
             const tok = tr.steps[this.step % tr.steps.length];
             if (tok) playTok(tr, tok, this.next, spb);
@@ -444,37 +453,88 @@
   E.Floaters = Floaters;
 
   // ----------------------------------------------------------------- portal
-  // Poki SDK wrapper. Does nothing when window.PokiSDK is absent (generic build).
+  // Bridge to whichever portal SDK the page loaded (Poki or CrazyGames).
+  // With neither SDK present every call is a no-op and the game runs as is.
+  const ADAPTERS = [
+    {
+      name: 'poki',
+      detect: () => !!(window.PokiSDK && typeof window.PokiSDK.init === 'function'),
+      init: () => window.PokiSDK.init(),
+      keepOnInitError: true, // Poki calls stay safe after a failed init (e.g. adblock)
+      loadingFinished: () => window.PokiSDK.gameLoadingFinished(),
+      gameplayStart: () => window.PokiSDK.gameplayStart(),
+      gameplayStop: () => window.PokiSDK.gameplayStop(),
+      // Returns a promise that settles when the break is over; onStart fires when an ad really plays.
+      commercialBreak: (onStart) => window.PokiSDK.commercialBreak(onStart),
+    },
+    {
+      name: 'crazygames',
+      detect: () => !!(window.CrazyGames && window.CrazyGames.SDK),
+      async init() {
+        const sdk = window.CrazyGames.SDK;
+        await sdk.init();
+        // On any other domain (e.g. self-hosted) every SDK call throws, so run without it.
+        if (sdk.environment === 'disabled') throw new Error('CrazyGames SDK disabled on this domain');
+        sdk.game.loadingStart();
+        const apply = (st) => A.setPortalMuted(!!(st && st.muteAudio));
+        apply(sdk.game.settings);
+        if (typeof sdk.game.addSettingsChangeListener === 'function') sdk.game.addSettingsChangeListener(apply);
+      },
+      loadingFinished: () => window.CrazyGames.SDK.game.loadingStop(),
+      gameplayStart: () => window.CrazyGames.SDK.game.gameplayStart(),
+      gameplayStop: () => window.CrazyGames.SDK.game.gameplayStop(),
+      happyTime: () => window.CrazyGames.SDK.game.happytime(),
+      // CrazyGames tracks tab/focus changes itself and wants midgame ads only
+      // between runs or levels, not when unpausing.
+      skipAutoStop: true,
+      skipAdOnResume: true,
+      commercialBreak: (onStart) => new Promise((resolve) => {
+        window.CrazyGames.SDK.ad.requestAd('midgame', { adStarted: onStart, adFinished: resolve, adError: resolve });
+      }),
+    },
+  ];
+
   const portal = (E.portal = {
-    sdk: null, playing: false,
+    api: null, name: 'none', playing: false,
     call(name) {
-      const s = this.sdk;
-      if (!s || typeof s[name] !== 'function') return undefined;
-      try { return s[name](); } catch (e) { return undefined; }
+      const a = this.api;
+      if (!a || typeof a[name] !== 'function') return undefined;
+      try { return a[name](); } catch (e) { return undefined; }
     },
     init() {
       return new Promise((resolve) => {
-        const sdk = window.PokiSDK;
-        if (!sdk || typeof sdk.init !== 'function') { resolve(); return; }
+        const a = ADAPTERS.find((x) => { try { return x.detect(); } catch (e) { return false; } });
+        if (!a) { resolve(); return; }
         let done = false;
-        const finish = () => { if (!done) { done = true; portal.sdk = sdk; resolve(); } };
-        try { sdk.init().then(finish, finish); } catch (e) { finish(); }
-        setTimeout(finish, 6000); // never hang the game if the SDK stalls
+        const finish = (ok) => {
+          if (done) return;
+          done = true;
+          if (ok || a.keepOnInitError) { portal.api = a; portal.name = a.name; }
+          resolve();
+        };
+        try { Promise.resolve(a.init()).then(() => finish(true), () => finish(false)); } catch (e) { finish(false); }
+        setTimeout(() => finish(false), 6000); // never hang the game if the SDK stalls
       });
     },
-    loadingFinished() { this.call('gameLoadingFinished'); },
+    loadingFinished() { this.call('loadingFinished'); },
     gameplayStart() { if (this.playing) return; this.playing = true; this.call('gameplayStart'); },
-    gameplayStop() { if (!this.playing) return; this.playing = false; this.call('gameplayStop'); },
-    // Resolves when the (possible) ad has finished. Mutes audio and blocks input meanwhile.
-    commercialBreak() {
-      const s = this.sdk;
-      if (!s || typeof s.commercialBreak !== 'function') return Promise.resolve();
+    // auto = the game paused itself because the tab or window lost focus.
+    gameplayStop(auto) {
+      if (!this.playing || (auto && this.api && this.api.skipAutoStop)) return;
+      this.playing = false;
+      this.call('gameplayStop');
+    },
+    happyTime() { this.call('happyTime'); },
+    // kind: 'restart' | 'level' | 'resume'. Resolves when the (possible) ad is over.
+    // Input is blocked meanwhile; audio is muted only while an ad actually plays.
+    commercialBreak(kind) {
+      const a = this.api;
+      if (!a || typeof a.commercialBreak !== 'function' || (kind === 'resume' && a.skipAdOnResume)) return Promise.resolve();
       E.inputEnabled = false;
       E.keys = {};
-      A.adPaused = true; A.refresh();
       const done = () => { A.adPaused = false; A.refresh(); E.inputEnabled = true; };
       let p;
-      try { p = s.commercialBreak(() => { A.adPaused = true; A.refresh(); }); } catch (e) { p = null; }
+      try { p = a.commercialBreak(() => { A.adPaused = true; A.refresh(); }); } catch (e) { p = null; }
       return Promise.resolve(p).then(done, done);
     },
   });
@@ -646,7 +706,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:v
     document.body.appendChild(overlay);
     updateSoundBtn();
   }
-  function updateSoundBtn() { if (soundBtn) soundBtn.innerHTML = A.muted ? ICON.soundOff : ICON.soundOn; }
+  function updateSoundBtn() { if (soundBtn) soundBtn.innerHTML = A.silent() ? ICON.soundOff : ICON.soundOn; }
   function updatePauseBtn() { if (pauseBtn) pauseBtn.classList.toggle('eg-hide', E.state !== 'playing' || cfg.noPause); }
 
   function overlayKey(code) {
@@ -751,7 +811,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:v
     if (!playedOnce) { playedOnce = true; go(); return; }
     E.state = 'ad';
     updatePauseBtn();
-    portal.commercialBreak().then(go);
+    portal.commercialBreak('restart').then(go);
   };
 
   // Ends the run. Returns true when this is a new best score.
@@ -764,6 +824,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:v
     const prev = E.store.get('best', 0);
     const isNew = score > prev;
     if (isNew) E.store.set('best', score);
+    if (isNew && prev > 0) portal.happyTime();
     const delay = opts.delay == null ? 0.8 : opts.delay;
     setTimeout(() => {
       if (E.state !== 'over') return;
@@ -787,11 +848,12 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:v
     return isNew;
   };
 
-  E.pause = () => {
+  // auto = paused because the tab/window lost focus (not by the player).
+  E.pause = (auto) => {
     if (E.state !== 'playing' || cfg.noPause) return;
     E.state = 'paused';
     E.keys = {};
-    portal.gameplayStop();
+    portal.gameplayStop(auto === true);
     updatePauseBtn();
     E.ui.show({
       title: E.t('paused'),
@@ -807,7 +869,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:v
     if (E.state !== 'paused') return;
     E.ui.hide();
     E.state = 'ad';
-    portal.commercialBreak().then(() => {
+    portal.commercialBreak('resume').then(() => {
       E.state = 'playing';
       updatePauseBtn();
       portal.gameplayStart();
@@ -828,7 +890,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:v
     if (E.state !== 'menu') return;
     E.ui.hide();
     E.state = 'ad';
-    portal.commercialBreak().then(() => {
+    portal.commercialBreak('level').then(() => {
       E.state = 'playing';
       updatePauseBtn();
       portal.gameplayStart();
@@ -902,11 +964,11 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:v
     document.addEventListener('visibilitychange', () => {
       A.hidden = document.hidden;
       A.refresh();
-      if (document.hidden && E.state === 'playing') E.pause();
+      if (document.hidden && E.state === 'playing') E.pause(true);
     });
     window.addEventListener('blur', () => {
       E.keys = {};
-      if (cfg.pauseOnBlur && E.state === 'playing') E.pause();
+      if (cfg.pauseOnBlur && E.state === 'playing') E.pause(true);
     });
 
     resize();
