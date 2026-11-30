@@ -5,14 +5,79 @@
 
   E.addStrings({
     en: {
-      tagline: 'Aim · Match 3 · Pop!',
-      howto: '<b>Aim</b> and <b>click</b> to shoot (on touch: drag and release, or <b>← →</b> + <b>Space</b>).<br>Match <b>3 or more</b> of a color. Tap the small bubble to swap. Keep them above the line!',
-      perfect: 'Perfect!', drop: 'Drop!', newRow: 'New row!',
+      tagline: 'Match 3 · Bloom · Chain!',
+      howto: '<b>Aim</b> with the <b>mouse</b> and <b>click</b> to shoot (or <b>← →</b> + <b>Space</b>). Match <b>3 or more</b> of a color.<br>Pop next to a <b>flower</b> and it blooms, painting its neighbors its color for chain pops! Click the small bubble or press <b>X</b> to swap.',
+      howtoTouch: '<b>Drag</b> to aim and <b>release</b> to shoot. Match <b>3 or more</b> of a color.<br>Pop next to a <b>flower</b> and it blooms, painting its neighbors its color for chain pops! Tap the small bubble to swap.',
+      perfect: 'Perfect!', drop: 'Drop!', newRow: 'New row!', bloom: 'Bloom!',
     },
     tr: {
-      tagline: 'Nişan al · 3 eşleştir · Patlat!',
-      howto: 'Nişan al ve <b>tıkla</b> (dokunmatikte sürükle bırak, ya da <b>← →</b> + <b>Boşluk</b>).<br>Aynı renkten <b>3 veya daha fazla</b> balonu birleştir. Değiştirmek için küçük balona dokun. Balonlar çizgiye ulaşmasın!',
-      perfect: 'Kusursuz!', drop: 'Düştü!', newRow: 'Yeni sıra!',
+      tagline: '3 eşleştir · Çiçek aç · Zincirle!',
+      howto: '<b>Fareyle</b> nişan al, <b>tıklayıp</b> fırlat (ya da <b>← →</b> + <b>Boşluk</b>). Aynı renkten <b>3 veya daha fazla</b> balonu birleştir.<br>Bir <b>çiçeğin</b> yanında patlatırsan çiçek açar, komşularını kendi rengine boyar ve zincirleme patlatır! Değiştirmek için küçük balona tıkla ya da <b>X</b>\'e bas.',
+      howtoTouch: 'Nişan almak için <b>sürükle</b>, fırlatmak için <b>bırak</b>. Aynı renkten <b>3 veya daha fazla</b> balonu birleştir.<br>Bir <b>çiçeğin</b> yanında patlatırsan çiçek açar, komşularını kendi rengine boyar ve zincirleme patlatır! Değiştirmek için küçük balona dokun.',
+      perfect: 'Kusursuz!', drop: 'Düştü!', newRow: 'Yeni sıra!', bloom: 'Çiçek açtı!',
+    },
+    es: {
+      tagline: "Une 3 · Florece · ¡Encadena!",
+      perfect: "¡Perfecto!",
+      drop: "¡Caída!",
+      newRow: "¡Nueva fila!",
+      bloom: "¡Florece!",
+      howto: "<b>Apunta</b> con el <b>ratón</b> y haz <b>clic</b> para disparar (o <b>← →</b> + <b>Espacio</b>). Une <b>3 o más</b> del mismo color.<br>¡Revienta burbujas junto a una <b>flor</b> y florecerá, pintando a sus vecinas de su color para hacer cadenas! Haz clic en la burbuja pequeña o pulsa <b>X</b> para cambiar.",
+      howtoTouch: "<b>Arrastra</b> para apuntar y <b>suelta</b> para disparar. Une <b>3 o más</b> del mismo color.<br>¡Revienta burbujas junto a una <b>flor</b> y florecerá, pintando a sus vecinas de su color para hacer cadenas! Toca la burbuja pequeña para cambiar.",
+    },
+    pt: {
+      tagline: "Junte 3 · Floresça · Encadeie!",
+      perfect: "Perfeito!",
+      drop: "Caiu!",
+      newRow: "Nova fileira!",
+      bloom: "Floresceu!",
+      howto: "<b>Mire</b> com o <b>mouse</b> e <b>clique</b> para atirar (ou <b>← →</b> + <b>Espaço</b>). Junte <b>3 ou mais</b> da mesma cor.<br>Estoure bolhas perto de uma <b>flor</b> e ela floresce, pintando as vizinhas da sua cor para fazer combos! Clique na bolha pequena ou aperte <b>X</b> para trocar.",
+      howtoTouch: "<b>Arraste</b> para mirar e <b>solte</b> para atirar. Junte <b>3 ou mais</b> da mesma cor.<br>Estoure bolhas perto de uma <b>flor</b> e ela floresce, pintando as vizinhas da sua cor para fazer combos! Toque na bolha pequena para trocar.",
+    },
+    de: {
+      tagline: "3 verbinden · Erblühen · Kettenreaktion!",
+      perfect: "Perfekt!",
+      drop: "Absturz!",
+      newRow: "Neue Reihe!",
+      bloom: "Erblüht!",
+      howto: "<b>Ziele</b> mit der <b>Maus</b> und <b>klicke</b> zum Schießen (oder <b>← →</b> + <b>Leertaste</b>). Verbinde <b>3 oder mehr</b> gleiche Farben.<br>Lass Blasen neben einer <b>Blume</b> platzen: Sie erblüht und färbt ihre Nachbarn in ihrer Farbe – für Kettenreaktionen! Klicke auf die kleine Blase oder drücke <b>X</b> zum Tauschen.",
+      howtoTouch: "<b>Ziehe</b> zum Zielen und <b>lass los</b> zum Schießen. Verbinde <b>3 oder mehr</b> gleiche Farben.<br>Lass Blasen neben einer <b>Blume</b> platzen: Sie erblüht und färbt ihre Nachbarn in ihrer Farbe – für Kettenreaktionen! Tippe auf die kleine Blase zum Tauschen.",
+    },
+    fr: {
+      tagline: "Aligne 3 · Fais éclore · Enchaîne !",
+      perfect: "Parfait !",
+      drop: "Chute !",
+      newRow: "Nouvelle rangée !",
+      bloom: "Éclosion !",
+      howto: "<b>Vise</b> avec la <b>souris</b> et <b>clique</b> pour tirer (ou <b>← →</b> + <b>Espace</b>). Relie <b>3 bulles ou plus</b> de la même couleur.<br>Éclate des bulles près d’une <b>fleur</b> : elle éclot et colore ses voisines de sa couleur pour des réactions en chaîne ! Clique sur la petite bulle ou appuie sur <b>X</b> pour échanger.",
+      howtoTouch: "<b>Glisse</b> pour viser et <b>relâche</b> pour tirer. Relie <b>3 bulles ou plus</b> de la même couleur.<br>Éclate des bulles près d’une <b>fleur</b> : elle éclot et colore ses voisines de sa couleur pour des réactions en chaîne ! Touche la petite bulle pour échanger.",
+    },
+    it: {
+      tagline: "Abbina 3 · Fai sbocciare · Concatena!",
+      perfect: "Perfetto!",
+      drop: "Giù!",
+      newRow: "Nuova fila!",
+      bloom: "Sboccia!",
+      howto: "<b>Mira</b> con il <b>mouse</b> e <b>clicca</b> per sparare (o <b>← →</b> + <b>Spazio</b>). Abbina <b>3 o più</b> bolle dello stesso colore.<br>Fai scoppiare le bolle accanto a un <b>fiore</b>: sboccerà e colorerà le vicine del suo colore, per reazioni a catena! Clicca la bolla piccola o premi <b>X</b> per scambiare.",
+      howtoTouch: "<b>Trascina</b> per mirare e <b>rilascia</b> per sparare. Abbina <b>3 o più</b> bolle dello stesso colore.<br>Fai scoppiare le bolle accanto a un <b>fiore</b>: sboccerà e colorerà le vicine del suo colore, per reazioni a catena! Tocca la bolla piccola per scambiare.",
+    },
+    pl: {
+      tagline: "Połącz 3 · Rozkwitnij · Łańcuch!",
+      perfect: "Idealnie!",
+      drop: "Spadają!",
+      newRow: "Nowy rząd!",
+      bloom: "Zakwitł!",
+      howto: "<b>Celuj</b> <b>myszą</b> i <b>kliknij</b>, aby strzelić (lub <b>← →</b> + <b>Spacja</b>). Połącz <b>3 lub więcej</b> baniek w jednym kolorze.<br>Rozbij bańki obok <b>kwiatka</b>, a zakwitnie i przemaluje sąsiadów na swój kolor – czas na reakcje łańcuchowe! Kliknij małą bańkę lub naciśnij <b>X</b>, aby zamienić.",
+      howtoTouch: "<b>Przeciągnij</b>, aby celować, i <b>puść</b>, aby strzelić. Połącz <b>3 lub więcej</b> baniek w jednym kolorze.<br>Rozbij bańki obok <b>kwiatka</b>, a zakwitnie i przemaluje sąsiadów na swój kolor – czas na reakcje łańcuchowe! Dotknij małej bańki, aby zamienić.",
+    },
+    ru: {
+      tagline: "Собери 3 · Расцвети · Цепочка!",
+      perfect: "Идеально!",
+      drop: "Падают!",
+      newRow: "Новый ряд!",
+      bloom: "Расцвёл!",
+      howto: "<b>Целься</b> <b>мышью</b> и <b>кликай</b>, чтобы стрелять (или <b>← →</b> + <b>Пробел</b>). Собирай <b>3 и больше</b> шаров одного цвета.<br>Лопни шары рядом с <b>цветком</b> — он распустится и перекрасит соседей в свой цвет для цепных реакций! Кликни маленький шар или нажми <b>X</b>, чтобы поменять.",
+      howtoTouch: "<b>Веди</b>, чтобы целиться, и <b>отпусти</b>, чтобы выстрелить. Собирай <b>3 и больше</b> шаров одного цвета.<br>Лопни шары рядом с <b>цветком</b> — он распустится и перекрасит соседей в свой цвет для цепных реакций! Коснись маленького шара, чтобы поменять.",
     },
   });
 
@@ -35,6 +100,8 @@
 
   let ox = 0, oy = 0;
   let rows, shot, current, next, aim, aiming, score, combo, misses, pops, falls, shiftY, overT, demoT, landing;
+  let blooms = [];
+  const BLOOM_PTS = 50;
 
   // ------------------------------------------------------------------ sfx
   const sfx = {
@@ -54,6 +121,10 @@
     },
     swap() { E.audio.tone({ f: 880, f2: 660, dur: 0.06, type: 'triangle', vol: 0.12 }); },
     over() { [523, 440, 349, 262].forEach((f, i) => E.audio.tone({ f, dur: 0.28, type: 'triangle', vol: 0.15, delay: i * 0.12 })); },
+    bloom(wave) {
+      const base = 659 * Math.pow(2, Math.min(wave, 5) * 2 / 12);
+      [0, 4, 7, 12].forEach((iv, i) => E.audio.tone({ f: base * Math.pow(2, iv / 12), dur: 0.4, type: 'sine', vol: 0.08, delay: 0.1 + (wave - 1) * 0.22 + i * 0.05 }));
+    },
   };
 
   function buildSong() {
@@ -145,11 +216,18 @@
     if (!row || c < 0 || c >= rowLen(row.o)) return -1;
     return row.c[c];
   };
+  const isBud = (i, c) => !!(rows[i] && rows[i].b[c]);
+  const clearCell = (i, c) => { rows[i].c[c] = -1; rows[i].b[c] = false; };
   function ensureRow(i) {
     while (rows.length <= i) {
       const o = rows.length ? 1 - rows[rows.length - 1].o : 0;
-      rows.push({ o, c: new Array(rowLen(o)).fill(-1) });
+      rows.push({ o, c: new Array(rowLen(o)).fill(-1), b: new Array(rowLen(o)).fill(false) });
     }
+  }
+  function randomBuds(o, chance) {
+    const b = new Array(rowLen(o)).fill(false);
+    if (Math.random() < chance) b[E.randInt(1, rowLen(o) - 2)] = true;
+    return b;
   }
   function neighbors(i, c) {
     const o = rows[i].o;
@@ -197,11 +275,19 @@
         r.c[c] = col;
       }
     }
+    // a few flower buds, never next to each other
+    let placed = 0;
+    for (let tries = 0; tries < 60 && placed < 3; tries++) {
+      const i = E.randInt(1, 5), r = rows[i], c = E.randInt(0, rowLen(r.o) - 1);
+      if (r.b[c] || neighbors(i, c).some(([a, b]) => isBud(a, b))) continue;
+      r.b[c] = true;
+      placed++;
+    }
   }
 
   function addRowTop() {
     const o = rows.length ? 1 - rows[0].o : 0;
-    rows.unshift({ o, c: randomRow(o) });
+    rows.unshift({ o, c: randomRow(o), b: randomBuds(o, 0.4) });
     shiftY = -ROW_H;
     sfx.row();
     E.shake(6, 0.25);
@@ -273,6 +359,7 @@
     misses = 0;
     pops = [];
     falls = [];
+    blooms.length = 0;
     shot = null;
     shiftY = 0;
     overT = -1;
@@ -309,32 +396,92 @@
     aim = E.clamp(a, -Math.PI + 0.12, -0.12);
   }
 
+  // Pops a list of cells (wave = cascade step, for staggered animation) and
+  // returns the flower buds that were inside it.
+  function popList(list, wave, popped) {
+    const buds = [];
+    list.forEach(([a, b], k) => {
+      const col = get(a, b);
+      pops.push({ x: cellX(rows[a].o, b), y: cellY(a), color: col, t: 0, delay: wave * 0.22 + k * 0.03, burst: false });
+      if (isBud(a, b)) buds.push([a, b, col]);
+      clearCell(a, b);
+      popped.push([a, b]);
+    });
+    return buds;
+  }
+  function budsAround(list) {
+    const out = [];
+    const seen = new Set();
+    for (const [a, b] of list) {
+      for (const [x, y] of neighbors(a, b)) {
+        const key = x + ',' + y;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        if (isBud(x, y) && get(x, y) >= 0) out.push([x, y, get(x, y)]);
+      }
+    }
+    return out;
+  }
+  // Blooming: each triggered bud paints its neighbours its colour; any
+  // resulting group of 3+ pops too, which can trigger more buds.
+  function bloomChain(buds, popped) {
+    let wave = 0, count = 0;
+    while (buds.length && wave < 8) {
+      wave++;
+      const painted = [];
+      for (const [x, y, col] of buds) {
+        if (rows[x]) rows[x].b[y] = false;
+        count++;
+        blooms.push({ x: cellX(rows[x].o, y), y: cellY(x), color: col, t: -(wave - 1) * 0.22 - 0.06, burst: false });
+        for (const [u, v] of neighbors(x, y)) {
+          const cur = get(u, v);
+          if (cur < 0) continue;
+          if (cur !== col) rows[u].c[v] = col;
+          painted.push([u, v]);
+        }
+        if (get(x, y) >= 0) painted.push([x, y]);
+      }
+      const toPop = new Map();
+      for (const [u, v] of painted) {
+        if (get(u, v) < 0 || toPop.has(u + ',' + v)) continue;
+        const cc = cluster(u, v);
+        if (cc.length >= 3) cc.forEach(([a, b]) => toPop.set(a + ',' + b, [a, b]));
+      }
+      const list = [...toPop.values()];
+      if (!list.length) break;
+      buds = popList(list, wave, popped).concat(budsAround(list));
+    }
+    return { count, wave };
+  }
+
   function place(i, c, color, demo) {
     ensureRow(i);
     rows[i].c[c] = color;
+    rows[i].b[c] = false;
     landing = { i, c, t: 0 };
     const cl = cluster(i, c);
     if (cl.length >= 3) {
       combo++;
       const mult = 1 + (combo - 1) * 0.5;
       const px = cellX(rows[i].o, c), py = cellY(i);
-      cl.forEach(([a, b], k) => {
-        pops.push({ x: cellX(rows[a].o, b), y: cellY(a), color: get(a, b), t: 0, delay: k * 0.03, burst: false });
-        rows[a].c[b] = -1;
-      });
+      const popped = [];
+      const buds = popList(cl, 0, popped).concat(budsAround(cl));
+      const bl = bloomChain(buds, popped);
       const fl = floating();
       fl.forEach(([a, b]) => {
         falls.push({ x: cellX(rows[a].o, b), y: cellY(a), vx: E.rand(-120, 120), vy: E.rand(-280, -80), color: get(a, b) });
-        rows[a].c[b] = -1;
+        clearCell(a, b);
       });
+      if (bl.count) floaters.add(E.t('bloom'), blooms[blooms.length - bl.count].x, blooms[blooms.length - bl.count].y - 50, { color: '#ffd0ea', size: 38, life: 1.3, vy: -40 });
       if (!demo) {
-        const pts = Math.round(cl.length * 10 * mult) + fl.length * 25;
+        const pts = Math.round(popped.length * 10 * mult) + fl.length * 25 + bl.count * BLOOM_PTS;
         score += pts;
         floaters.add('+' + pts, px, py, { color: '#ffffff', size: 34, life: 0.9 });
         if (fl.length) floaters.add(E.t('drop'), px, py - 44, { color: '#ffe14d', size: 30, life: 1.0 });
-        sfx.pop(cl.length);
+        sfx.pop(popped.length);
+        if (bl.count) sfx.bloom(bl.wave);
         if (fl.length) sfx.drop();
-        E.shake(2 + Math.min(10, cl.length + fl.length), 0.2);
+        E.shake(2 + Math.min(12, popped.length + fl.length), 0.2);
       }
     } else {
       combo = 0;
@@ -350,7 +497,7 @@
         E.audio.jingle();
       }
       rows = [];
-      for (let k = 0; k < 5; k++) { ensureRow(k); rows[k].c = randomRow(rows[k].o); }
+      for (let k = 0; k < 5; k++) { ensureRow(k); rows[k].c = randomRow(rows[k].o); rows[k].b = randomBuds(rows[k].o, k ? 0.5 : 0); }
     }
     const inPlay = colorsInPlay();
     if (inPlay.indexOf(current) < 0) current = pickColor();
@@ -399,6 +546,36 @@
     }
   }
 
+  // Attract-mode aim: try a fan of angles and pick the shot that pops (and blooms) the most.
+  function landingCell(a) {
+    let x = SX, y = SY, vx = Math.cos(a), vy = Math.sin(a);
+    const minX = X0 + BR, maxX = X0 + COLS * 2 * BR - BR;
+    for (let k = 0; k < 400; k++) {
+      x += vx * 8;
+      y += vy * 8;
+      if (x < minX) { x = minX; vx = Math.abs(vx); }
+      if (x > maxX) { x = maxX; vx = -Math.abs(vx); }
+      if (y <= TOPY + BR || hitsBubble(x, y)) return snap(x, Math.max(y, TOPY + BR));
+    }
+    return null;
+  }
+  function bestDemoAim() {
+    let best = E.rand(-Math.PI + 0.5, -0.5), bs = -1;
+    for (let k = 0; k < 40; k++) {
+      const a = -Math.PI + 0.2 + (k / 39) * (Math.PI - 0.4);
+      const cell = landingCell(a);
+      if (!cell) continue;
+      const [i, c] = cell;
+      rows[i].c[c] = current;
+      const cl = cluster(i, c);
+      const bud = cl.length >= 3 ? budsAround(cl).length + cl.filter(([u, v]) => isBud(u, v)).length : 0;
+      rows[i].c[c] = -1;
+      const sc = (cl.length >= 3 ? cl.length * 10 : 0) + bud * 25 + Math.random() * 6;
+      if (sc > bs) { bs = sc; best = a; }
+    }
+    return best;
+  }
+
   function guidePath() {
     const pts = [];
     let x = SX, y = SY, vx = Math.cos(aim), vy = Math.sin(aim);
@@ -430,6 +607,15 @@
       }
       if (p.t - p.delay > 0.22) pops.splice(k, 1);
     }
+    for (let k = blooms.length - 1; k >= 0; k--) {
+      const b = blooms[k];
+      b.t += dt;
+      if (!b.burst && b.t >= 0) {
+        b.burst = true;
+        parts.emit(b.x, b.y, { count: 20, color: ['#ffd0ea', '#ff8fc8', COLORS[b.color], '#ffffff'], speed: [90, 380], life: [0.4, 0.9], size: [3, 7], drag: 2.4, gravity: 160 });
+      }
+      if (b.t > 0.8) blooms.splice(k, 1);
+    }
     for (let k = falls.length - 1; k >= 0; k--) {
       const f = falls[k];
       f.vy += 1900 * dt;
@@ -447,9 +633,9 @@
       if (shot) stepShot(dt);
       demoT -= dt;
       if (demoT <= 0 && !shot) {
-        aim = E.rand(-Math.PI + 0.5, -0.5);
+        aim = bestDemoAim();
         fire(true);
-        demoT = 1.1;
+        demoT = 1.0;
       }
     }
   }
@@ -462,6 +648,36 @@
     if (alpha != null) ctx.globalAlpha = alpha;
     ctx.drawImage(spr, x - s / 2, y - s / 2, s, s);
     if (alpha != null) ctx.globalAlpha = 1;
+  }
+
+  function drawFlower(ctx, x, y, size, open, rot, alpha) {
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.translate(x, y);
+    ctx.rotate(rot);
+    const n = 5;
+    ctx.shadowColor = 'rgba(120,0,60,0.45)';
+    ctx.shadowBlur = size * 0.25;
+    for (let i = 0; i < n; i++) {
+      ctx.rotate((Math.PI * 2) / n);
+      ctx.fillStyle = '#ffffff';
+      ctx.beginPath();
+      ctx.ellipse(0, -size * (0.32 + 0.18 * open), size * (0.17 + 0.07 * open), size * (0.3 + 0.12 * open), 0, 0, 6.283);
+      ctx.fill();
+    }
+    ctx.shadowBlur = 0;
+    for (let i = 0; i < n; i++) {
+      ctx.rotate((Math.PI * 2) / n);
+      ctx.fillStyle = '#ff8fc8';
+      ctx.beginPath();
+      ctx.ellipse(0, -size * (0.24 + 0.14 * open), size * (0.07 + 0.04 * open), size * (0.16 + 0.08 * open), 0, 0, 6.283);
+      ctx.fill();
+    }
+    ctx.fillStyle = '#ffd23f';
+    ctx.beginPath(); ctx.arc(0, 0, size * 0.2, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#ff9a3c';
+    ctx.beginPath(); ctx.arc(0, 0, size * 0.09, 0, 6.283); ctx.fill();
+    ctx.restore();
   }
 
   function render(ctx, view) {
@@ -502,8 +718,22 @@
         if (v < 0) continue;
         let sc = 1;
         if (landing && landing.i === i && landing.c === c) sc = 1 + Math.sin((landing.t / 0.25) * Math.PI) * 0.12;
-        drawBubble(ctx, cellX(r.o, c), y, gray >= 0 && rows.length - 1 - i < gray ? -1 : v, sc);
+        const grayed = gray >= 0 && rows.length - 1 - i < gray;
+        drawBubble(ctx, cellX(r.o, c), y, grayed ? -1 : v, sc);
+        if (r.b[c] && !grayed) drawFlower(ctx, cellX(r.o, c), y, BR * 0.8 * sc, 0.15 + 0.1 * Math.sin(E.time * 3 + c), Math.sin(E.time * 0.8 + i) * 0.3, 1);
       }
+    }
+    for (const b of blooms) {
+      if (b.t < 0) continue;
+      const t = b.t / 0.8;
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.strokeStyle = COLORS[b.color];
+      ctx.globalAlpha = Math.max(0, 0.8 - t);
+      ctx.lineWidth = 10 * (1 - t);
+      ctx.beginPath(); ctx.arc(b.x, b.y + shiftY, BR * (1 + t * 2.6), 0, 6.283); ctx.stroke();
+      ctx.restore();
+      drawFlower(ctx, b.x, b.y + shiftY, BR * (0.8 + 1.1 * E.ease.outBack(Math.min(1, t * 2))), Math.min(1, t * 3), t * 2, Math.max(0, 1 - Math.max(0, t - 0.5) * 2));
     }
     for (const p of pops) {
       const t = (p.t - p.delay) / 0.22;
@@ -562,7 +792,7 @@
       E.hud.score(0);
       E.hud.sub(`${E.t('best')}: ${E.store.get('best', 0)}`);
     },
-    onTitle() { newRun(); },
+    onTitle() { newRun(); blooms.length = 0; },
     resize(view) {
       ox = (view.w - AW) / 2;
       oy = (view.h - AH) / 2;

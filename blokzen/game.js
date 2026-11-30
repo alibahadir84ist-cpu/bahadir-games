@@ -5,16 +5,104 @@
 
   E.addStrings({
     en: {
-      tagline: 'Fit the blocks · Clear the lines',
-      howto: 'Drag the pieces onto the board.<br>Fill a whole <b>row</b> or <b>column</b> to clear it. No room left = game over.',
+      tagline: 'Clear the lines · Bloom the lotus',
+      howto: 'Drag the pieces onto the board with the <b>mouse</b>. Fill a <b>row</b> or <b>column</b> to clear it.<br>Clear a line over a <b>lotus</b> and it blooms, clearing the blocks around it too!',
+      howtoTouch: 'Drag the pieces onto the board with your <b>finger</b>. Fill a <b>row</b> or <b>column</b> to clear it.<br>Clear a line over a <b>lotus</b> and it blooms, clearing the blocks around it too!',
       noSpace: 'No room left!',
       great: 'Great!', amazing: 'Amazing!', unreal: 'Unreal!', perfect: 'Perfect clear!', combo: 'Combo x{n}',
+      bloom: 'Bloom!',
     },
     tr: {
-      tagline: 'Blokları yerleştir · Çizgileri temizle',
-      howto: 'Parçaları sürükleyip tahtaya bırak.<br>Bir <b>satırı</b> ya da <b>sütunu</b> doldurunca patlar. Yer kalmazsa oyun biter.',
+      tagline: 'Çizgileri temizle · Nilüferi açtır',
+      howto: 'Parçaları <b>fareyle</b> sürükleyip tahtaya bırak. Dolan <b>satır</b> ya da <b>sütun</b> patlar.<br>Bir <b>nilüferin</b> üstünden geçen çizgiyi patlatırsan çiçek açar ve etrafındaki blokları da temizler!',
+      howtoTouch: 'Parçaları <b>parmağınla</b> sürükleyip tahtaya bırak. Dolan <b>satır</b> ya da <b>sütun</b> patlar.<br>Bir <b>nilüferin</b> üstünden geçen çizgiyi patlatırsan çiçek açar ve etrafındaki blokları da temizler!',
       noSpace: 'Yer kalmadı!',
       great: 'Harika!', amazing: 'Muhteşem!', unreal: 'İnanılmaz!', perfect: 'Tertemiz!', combo: 'Kombo x{n}',
+      bloom: 'Çiçek açtı!',
+    },
+    es: {
+      tagline: "Limpia líneas · Haz florecer el loto",
+      noSpace: "¡No queda espacio!",
+      great: "¡Genial!",
+      amazing: "¡Increíble!",
+      unreal: "¡Brutal!",
+      perfect: "¡Tablero limpio!",
+      combo: "Combo x{n}",
+      bloom: "¡Florece!",
+      howto: "Arrastra las piezas al tablero con el <b>ratón</b>. Llena una <b>fila</b> o <b>columna</b> para limpiarla.<br>¡Limpia una línea sobre un <b>loto</b> y florecerá, limpiando también los bloques de alrededor!",
+      howtoTouch: "Arrastra las piezas al tablero con el <b>dedo</b>. Llena una <b>fila</b> o <b>columna</b> para limpiarla.<br>¡Limpia una línea sobre un <b>loto</b> y florecerá, limpiando también los bloques de alrededor!",
+    },
+    pt: {
+      tagline: "Limpe linhas · Faça a lótus florescer",
+      noSpace: "Sem espaço!",
+      great: "Ótimo!",
+      amazing: "Incrível!",
+      unreal: "Insano!",
+      perfect: "Tabuleiro limpo!",
+      combo: "Combo x{n}",
+      bloom: "Floresceu!",
+      howto: "Arraste as peças para o tabuleiro com o <b>mouse</b>. Complete uma <b>linha</b> ou <b>coluna</b> para limpá-la.<br>Limpe uma linha sobre uma <b>lótus</b> e ela floresce, limpando também os blocos ao redor!",
+      howtoTouch: "Arraste as peças para o tabuleiro com o <b>dedo</b>. Complete uma <b>linha</b> ou <b>coluna</b> para limpá-la.<br>Limpe uma linha sobre uma <b>lótus</b> e ela floresce, limpando também os blocos ao redor!",
+    },
+    de: {
+      tagline: "Reihen räumen · Lotus erblühen lassen",
+      noSpace: "Kein Platz mehr!",
+      great: "Super!",
+      amazing: "Klasse!",
+      unreal: "Wahnsinn!",
+      perfect: "Alles leer!",
+      combo: "Kombo x{n}",
+      bloom: "Erblüht!",
+      howto: "Ziehe die Teile mit der <b>Maus</b> aufs Brett. Fülle eine <b>Reihe</b> oder <b>Spalte</b>, um sie zu räumen.<br>Räume eine Linie über einem <b>Lotus</b> und er erblüht – dabei verschwinden auch die Blöcke um ihn herum!",
+      howtoTouch: "Ziehe die Teile mit dem <b>Finger</b> aufs Brett. Fülle eine <b>Reihe</b> oder <b>Spalte</b>, um sie zu räumen.<br>Räume eine Linie über einem <b>Lotus</b> und er erblüht – dabei verschwinden auch die Blöcke um ihn herum!",
+    },
+    fr: {
+      tagline: "Efface les lignes · Fais éclore le lotus",
+      noSpace: "Plus de place !",
+      great: "Bien !",
+      amazing: "Génial !",
+      unreal: "Incroyable !",
+      perfect: "Grille vide !",
+      combo: "Combo x{n}",
+      bloom: "Éclosion !",
+      howto: "Glisse les pièces sur la grille avec la <b>souris</b>. Remplis une <b>ligne</b> ou une <b>colonne</b> pour l’effacer.<br>Efface une ligne sur un <b>lotus</b> : il éclot et efface aussi les blocs autour !",
+      howtoTouch: "Glisse les pièces sur la grille avec le <b>doigt</b>. Remplis une <b>ligne</b> ou une <b>colonne</b> pour l’effacer.<br>Efface une ligne sur un <b>lotus</b> : il éclot et efface aussi les blocs autour !",
+    },
+    it: {
+      tagline: "Libera le linee · Fai sbocciare il loto",
+      noSpace: "Non c’è più spazio!",
+      great: "Ottimo!",
+      amazing: "Fantastico!",
+      unreal: "Pazzesco!",
+      perfect: "Tabellone pulito!",
+      combo: "Combo x{n}",
+      bloom: "Sboccia!",
+      howto: "Trascina i pezzi sul tabellone con il <b>mouse</b>. Riempi una <b>riga</b> o una <b>colonna</b> per liberarla.<br>Libera una linea sopra un <b>loto</b> e sboccerà, eliminando anche i blocchi intorno!",
+      howtoTouch: "Trascina i pezzi sul tabellone con il <b>dito</b>. Riempi una <b>riga</b> o una <b>colonna</b> per liberarla.<br>Libera una linea sopra un <b>loto</b> e sboccerà, eliminando anche i blocchi intorno!",
+    },
+    pl: {
+      tagline: "Czyść linie · Niech lotos zakwitnie",
+      noSpace: "Brak miejsca!",
+      great: "Świetnie!",
+      amazing: "Niesamowite!",
+      unreal: "Obłęd!",
+      perfect: "Czysta plansza!",
+      combo: "Combo x{n}",
+      bloom: "Zakwitł!",
+      howto: "Przeciągnij klocki na planszę <b>myszą</b>. Wypełnij <b>rząd</b> lub <b>kolumnę</b>, aby je wyczyścić.<br>Wyczyść linię nad <b>lotosem</b>, a zakwitnie i usunie też klocki wokół siebie!",
+      howtoTouch: "Przeciągnij klocki na planszę <b>palcem</b>. Wypełnij <b>rząd</b> lub <b>kolumnę</b>, aby je wyczyścić.<br>Wyczyść linię nad <b>lotosem</b>, a zakwitnie i usunie też klocki wokół siebie!",
+    },
+    ru: {
+      tagline: "Собирай линии · Пусть цветёт лотос",
+      noSpace: "Нет места!",
+      great: "Отлично!",
+      amazing: "Потрясающе!",
+      unreal: "Невероятно!",
+      perfect: "Поле чистое!",
+      combo: "Комбо x{n}",
+      bloom: "Расцвёл!",
+      howto: "Перетаскивай фигуры на поле <b>мышью</b>. Заполни <b>ряд</b> или <b>столбец</b>, чтобы он исчез.<br>Убери линию на <b>лотосе</b> — он расцветёт и уберёт блоки вокруг себя!",
+      howtoTouch: "Перетаскивай фигуры на поле <b>пальцем</b>. Заполни <b>ряд</b> или <b>столбец</b>, чтобы он исчез.<br>Убери линию на <b>лотосе</b> — он расцветёт и уберёт блоки вокруг себя!",
     },
   });
 
@@ -44,6 +132,9 @@
   const blobs = [];
 
   let grid, pop, clearing, tray, drag, preview, score, combo, overT;
+  let lotus, blooms, bot, demoT;
+  const MAX_LOTUS = 2;
+  const BLOOM_PTS = 40;
   let bx = 0, by = 0, board = 600, cell = 75, trayCell = 40, slots = [];
 
   // ------------------------------------------------------------------ sfx
@@ -64,6 +155,11 @@
     },
     deal() { E.audio.noise({ filter: 'bandpass', freq: 900, freq2: 3200, dur: 0.22, vol: 0.07, q: 2 }); },
     over() { [392, 330, 262, 196].forEach((f, i) => E.audio.tone({ f, dur: 0.3, type: 'triangle', vol: 0.16, delay: i * 0.13 })); },
+    bloom(n) {
+      [784, 988, 1175, 1568].forEach((f, i) => E.audio.tone({ f, dur: 0.5, type: 'sine', vol: 0.09, delay: 0.12 + i * 0.06 + (n - 1) * 0.02 }));
+      E.audio.noise({ filter: 'bandpass', freq: 6000, q: 2, dur: 0.6, vol: 0.05, delay: 0.1 });
+    },
+    sprout() { E.audio.tone({ f: 1318, f2: 1760, dur: 0.12, type: 'sine', vol: 0.06 }); },
   };
 
   function buildSong() {
@@ -126,19 +222,60 @@
     return false;
   };
 
-  function deal() {
+  function deal(quiet) {
     const set = [randomPiece(), randomPiece(), randomPiece()];
     if (!set.some(anyFit)) {
       for (let k = 0; k < 60; k++) { const pc = randomPiece(); if (anyFit(pc)) { set[0] = pc; break; } }
     }
     tray = set.map((pc, i) => ({ piece: pc, x: slots[i].x + 500, y: slots[i].y, s: trayCell * 0.4, fit: true, delay: i * 0.07 }));
     refreshFits();
-    sfx.deal();
+    if (lotus.size < MAX_LOTUS && sproutLotus() && !quiet) sfx.sprout();
+    if (!quiet) sfx.deal();
+  }
+
+  // A lotus bud sprouts on a random empty cell (away from other buds).
+  function sproutLotus() {
+    const free = [];
+    for (let k = 0; k < N * N; k++) {
+      if (grid[k] >= 0 || lotus.has(k)) continue;
+      const r = Math.floor(k / N), c = k % N;
+      let near = false;
+      lotus.forEach((o) => { if (Math.abs(Math.floor(o / N) - r) <= 2 && Math.abs((o % N) - c) <= 2) near = true; });
+      if (!near) free.push(k);
+    }
+    if (!free.length) return false;
+    const k = E.choice(free);
+    lotus.add(k);
+    blooms.push({ k, t: 0, sprout: true });
+    return true;
+  }
+
+  // Grows a set of cells to clear with every covered lotus it touches:
+  // each bloom also clears the filled cells in the 3x3 around it (and can chain).
+  function bloomArea(g, set) {
+    const queue = [];
+    set.forEach((k) => { if (lotus.has(k)) queue.push(k); });
+    const seen = new Set(queue);
+    for (let q = 0; q < queue.length; q++) {
+      const k = queue[q];
+      const r = Math.floor(k / N), c = k % N;
+      for (let dr = -1; dr <= 1; dr++) {
+        for (let dc = -1; dc <= 1; dc++) {
+          const rr = r + dr, cc = c + dc;
+          if (rr < 0 || cc < 0 || rr >= N || cc >= N) continue;
+          const kk = rr * N + cc;
+          if (g[kk] < 0) continue;
+          set.add(kk);
+          if (lotus.has(kk) && !seen.has(kk)) { seen.add(kk); queue.push(kk); }
+        }
+      }
+    }
+    return queue;
   }
   function refreshFits() { for (const t of tray) if (t) t.fit = anyFit(t.piece); }
 
   // ------------------------------------------------------------- gameplay
-  function resetBoard() {
+  function resetBoard(quiet) {
     grid = new Array(N * N).fill(-1);
     pop = new Float32Array(N * N);
     clearing = [];
@@ -147,9 +284,13 @@
     score = 0;
     combo = 0;
     overT = -1;
+    lotus = new Set();
+    blooms = [];
+    bot = null;
+    demoT = 1.0;
     parts.clear();
     floaters.clear();
-    deal();
+    deal(quiet);
   }
 
   function dragTopLeft() {
@@ -176,10 +317,19 @@
     const filled = grid.slice();
     for (const [r, c] of pc.cells) filled[(r0 + r) * N + c0 + c] = pc.color;
     const fl = fullLines(filled);
-    preview = { r0, c0, rows: fl.rows, cols: fl.cols };
+    const cells = lineCells(fl.rows, fl.cols);
+    const bloomed = bloomArea(filled, cells);
+    preview = { r0, c0, cells, bloomed };
   }
 
-  function place(i, r0, c0) {
+  function lineCells(rows, cols) {
+    const set = new Set();
+    rows.forEach((r) => { for (let c = 0; c < N; c++) set.add(r * N + c); });
+    cols.forEach((c) => { for (let r = 0; r < N; r++) set.add(r * N + c); });
+    return set;
+  }
+
+  function place(i, r0, c0, demo) {
     const pc = tray[i].piece;
     for (const [r, c] of pc.cells) { const k = (r0 + r) * N + c0 + c; grid[k] = pc.color; pop[k] = 1; }
     tray[i] = null;
@@ -190,9 +340,14 @@
     const pr = r0 + pc.h / 2, pcc = c0 + pc.w / 2;
     if (lines > 0) {
       combo++;
-      const set = new Set();
-      rows.forEach((r) => { for (let c = 0; c < N; c++) set.add(r * N + c); });
-      cols.forEach((c) => { for (let r = 0; r < N; r++) set.add(r * N + c); });
+      const set = lineCells(rows, cols);
+      const bloomed = bloomArea(grid, set);
+      bloomed.forEach((k, n) => {
+        lotus.delete(k);
+        blooms.push({ k, t: -n * 0.12, sprout: false });
+        const lx = bx + ((k % N) + 0.5) * cell, ly = by + (Math.floor(k / N) + 0.5) * cell;
+        floaters.add(E.t('bloom'), lx, ly - cell * 0.4, { color: '#ffb3df', size: cell * 0.55, life: 1.3, vy: -45 });
+      });
       let sx = 0, sy = 0;
       set.forEach((k) => {
         const r = Math.floor(k / N), c = k % N;
@@ -202,7 +357,7 @@
         sy += by + (r + 0.5) * cell;
       });
       const mult = 1 + (combo - 1) * 0.5;
-      let pts = Math.round(10 * lines * lines * mult);
+      let pts = Math.round(10 * lines * lines * mult) + bloomed.length * BLOOM_PTS + Math.max(0, set.size - lines * N) * 2;
       const cx = sx / set.size, cy = sy / set.size;
       let word = lines >= 4 ? E.t('unreal') : lines === 3 ? E.t('amazing') : lines === 2 ? E.t('great') : null;
       if (grid.every((v) => v < 0)) { pts += 300; word = E.t('perfect'); }
@@ -210,22 +365,67 @@
       floaters.add('+' + pts, cx, cy, { color: '#fff', size: cell * 0.62, life: 1.0 });
       if (word) floaters.add(word, cx, cy - cell * 0.85, { color: PALETTE[pc.color][0], size: cell * 0.7, life: 1.25, vy: -50 });
       if (combo > 1) floaters.add(E.t('combo', { n: combo }), cx, cy + cell * 0.8, { color: '#ffe14d', size: cell * 0.48, life: 1.1, vy: -40 });
-      sfx.clear(lines, combo);
-      E.shake(3 + lines * 2.5, 0.25);
+      if (!demo) {
+        sfx.clear(lines, combo);
+        if (bloomed.length) sfx.bloom(bloomed.length);
+        E.shake(3 + lines * 2.5 + bloomed.length * 2, 0.25);
+      }
     } else {
       combo = 0;
-      sfx.place();
+      if (!demo) sfx.place();
       parts.emit(bx + pcc * cell, by + pr * cell, { count: 8, color: PALETTE[pc.color][0], speed: [40, 160], life: [0.2, 0.4], size: [2, 4] });
     }
 
-    if (tray.every((t) => !t)) deal();
+    if (tray.every((t) => !t)) deal(demo);
     else refreshFits();
+    if (demo) {
+      if (!tray.some((t) => t && t.fit)) { resetBoard(true); tray.forEach((t, j) => { t.x = slots[j].x; t.s = trayCell; t.delay = 0; }); }
+      return;
+    }
     E.hud.score(score);
     if (!tray.some((t) => t && t.fit)) {
       overT = 0;
       sfx.over();
       E.gameOver(score, { delay: 1.6, title: E.t('noSpace') });
     }
+  }
+
+  // Title-screen attract mode: a bot that likes clearing lines and blooming lotuses.
+  function botPick() {
+    let best = null, bs = -1;
+    for (let i = 0; i < 3; i++) {
+      const t = tray[i];
+      if (!t || !t.fit || t.delay > 0) continue;
+      const pc = t.piece;
+      for (let r0 = 0; r0 <= N - pc.h; r0++) {
+        for (let c0 = 0; c0 <= N - pc.w; c0++) {
+          if (!fits(pc, r0, c0)) continue;
+          const g = grid.slice();
+          let touch = 0;
+          for (const [r, c] of pc.cells) {
+            const rr = r0 + r, cc = c0 + c;
+            g[rr * N + cc] = pc.color;
+            if (rr === 0 || rr === N - 1 || grid[(rr - 1) * N + cc] >= 0 || grid[(rr + 1) * N + cc] >= 0) touch++;
+            if (cc === 0 || cc === N - 1 || grid[rr * N + cc - 1] >= 0 || grid[rr * N + cc + 1] >= 0) touch++;
+          }
+          const fl = fullLines(g);
+          const cells = lineCells(fl.rows, fl.cols);
+          const bl = bloomArea(g, cells).length;
+          // prefer filling nearly-complete lines and covering lotus buds
+          let fill = 0, onLotus = 0;
+          for (const [r, c] of pc.cells) {
+            const rr = r0 + r, cc = c0 + c;
+            if (lotus.has(rr * N + cc)) onLotus++;
+            let nr = 0, nc = 0;
+            for (let x = 0; x < N; x++) { if (g[rr * N + x] >= 0) nr++; if (g[x * N + cc] >= 0) nc++; }
+            fill += nr * nr + nc * nc;
+          }
+          const sc = (fl.rows.length + fl.cols.length) * 12 + bl * 15 + onLotus * 4 + fill * 0.04 + touch * 0.4 + Math.random() * 2;
+          if (sc > bs) { bs = sc; best = { i, r0, c0, t: 0 }; }
+        }
+      }
+    }
+    return best;
   }
 
   // --------------------------------------------------------------- layout
@@ -276,6 +476,39 @@
     E.roundRect(ctx, x + g, y + g, s - 2 * g, s - 2 * g, s * 0.17);
     ctx.fill();
   }
+  // Lotus flower: open = 0 (closed bud) .. 1 (full bloom).
+  function petal(ctx, a, dist, len, wid, color) {
+    ctx.save();
+    ctx.rotate(a);
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.moveTo(0, -dist + len * 0.1);
+    ctx.quadraticCurveTo(wid, -dist - len * 0.45, 0, -dist - len);
+    ctx.quadraticCurveTo(-wid, -dist - len * 0.45, 0, -dist + len * 0.1);
+    ctx.fill();
+    ctx.restore();
+  }
+  function drawLotus(ctx, x, y, s, open, alpha) {
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.translate(x, y);
+    const len = s * (0.3 + 0.14 * open);
+    const wid = s * (0.1 + 0.08 * open);
+    const outer = 7;
+    const fan = 0.5 + 1.25 * open; // radians of spread on each side
+    for (let i = 0; i < outer; i++) {
+      const a = (i / (outer - 1) - 0.5) * 2 * fan;
+      petal(ctx, a, s * 0.02, len, wid, i % 2 ? '#ff6fb5' : '#ff8fc8');
+    }
+    if (open > 0.5) {
+      for (let i = 0; i < 6; i++) petal(ctx, Math.PI + (i / 5 - 0.5) * 2 * (open - 0.5) * 2.4, s * 0.02, len * 0.8, wid * 0.9, '#ff5aa5');
+    }
+    for (const a of [-0.32, 0, 0.32]) petal(ctx, a * (0.6 + open), 0, len * 0.78, wid * 0.8, '#ffd6ec');
+    ctx.fillStyle = '#ffe14d';
+    ctx.beginPath(); ctx.arc(0, -s * 0.03, s * (0.045 + 0.04 * open), 0, 6.283); ctx.fill();
+    ctx.restore();
+  }
+
   function drawPiece(ctx, pc, cx, cy, s, alpha) {
     const x0 = cx - (pc.w * s) / 2, y0 = cy - (pc.h * s) / 2;
     for (const [r, c] of pc.cells) drawBlock(ctx, x0 + c * s, y0 + r * s, s, pc.color, alpha);
@@ -315,14 +548,25 @@
       }
     }
 
+    // lotus buds waiting on empty cells
+    for (const k of lotus) {
+      if (grid[k] >= 0) continue;
+      const sp = blooms.find((b) => b.sprout && b.k === k);
+      const grow = sp ? E.ease.outBack(Math.min(1, sp.t / 0.5)) : 1;
+      const sway = Math.sin(E.time * 2 + k) * 0.06;
+      ctx.save();
+      ctx.translate(bx + ((k % N) + 0.5) * cell, by + (Math.floor(k / N) + 0.58) * cell);
+      ctx.rotate(sway);
+      ctx.fillStyle = 'rgba(80,220,140,0.35)';
+      ctx.beginPath(); ctx.ellipse(0, cell * 0.14, cell * 0.36 * grow, cell * 0.14 * grow, 0, 0, 6.283); ctx.fill();
+      drawLotus(ctx, 0, 0, cell * grow, 0.25 + 0.1 * Math.sin(E.time * 3 + k), 1);
+      ctx.restore();
+    }
+
     const pv = preview && drag ? preview : null;
     const pvPiece = pv ? tray[drag.i].piece : null;
     const pulse = 0.55 + 0.45 * Math.sin(E.time * 10);
-    const hl = new Set();
-    if (pv) {
-      pv.rows.forEach((r) => { for (let c = 0; c < N; c++) hl.add(r * N + c); });
-      pv.cols.forEach((c) => { for (let r = 0; r < N; r++) hl.add(r * N + c); });
-    }
+    const hl = pv ? pv.cells : new Set();
     const grayUpTo = overT >= 0 ? Math.floor(overT * 60) : -1;
     for (let k = 0; k < N * N; k++) {
       const v = grid[k];
@@ -332,9 +576,14 @@
       const x = bx + c * cell - (s - cell) / 2, y = by + r * cell - (s - cell) / 2;
       if (k < grayUpTo) { drawGray(ctx, x, y, s); continue; }
       drawBlock(ctx, x, y, s, hl.has(k) ? pvPiece.color : v, 1);
+      if (lotus.has(k)) drawLotus(ctx, x + s / 2, y + s * 0.5, s * 0.9, hl.has(k) ? 0.6 + 0.3 * pulse : 0.45, 1);
     }
     if (pv) {
-      for (const [r, c] of pvPiece.cells) drawBlock(ctx, bx + (pv.c0 + c) * cell, by + (pv.r0 + r) * cell, cell, pvPiece.color, 0.38);
+      for (const [r, c] of pvPiece.cells) {
+        drawBlock(ctx, bx + (pv.c0 + c) * cell, by + (pv.r0 + r) * cell, cell, pvPiece.color, 0.38);
+        const k = (pv.r0 + r) * N + pv.c0 + c;
+        if (lotus.has(k)) drawLotus(ctx, bx + (pv.c0 + c + 0.5) * cell, by + (pv.r0 + r + 0.47) * cell, cell * 0.8, hl.has(k) ? 0.6 + 0.3 * pulse : 0.4, 0.9);
+      }
       if (hl.size) {
         ctx.save();
         ctx.globalCompositeOperation = 'lighter';
@@ -373,6 +622,19 @@
       drawPiece(ctx, t.piece, t.x, t.y, t.s, 1);
       ctx.restore();
     }
+    // blooming lotuses
+    for (const b of blooms) {
+      if (b.sprout || b.t < 0) continue;
+      const t = b.t / 0.9;
+      const lx = bx + ((b.k % N) + 0.5) * cell, ly = by + (Math.floor(b.k / N) + 0.5) * cell;
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.strokeStyle = `rgba(255,150,210,${Math.max(0, 0.7 - t * 0.7)})`;
+      ctx.lineWidth = cell * 0.12 * (1 - t);
+      ctx.beginPath(); ctx.arc(lx, ly, cell * (0.4 + t * 1.6), 0, 6.283); ctx.stroke();
+      ctx.restore();
+      drawLotus(ctx, lx, ly, cell * (1.1 + 0.9 * E.ease.outCubic(Math.min(1, t * 1.6))), Math.min(1, t * 2.2), Math.max(0, 1 - Math.max(0, t - 0.55) * 2.4));
+    }
     parts.draw(ctx, false);
     floaters.draw(ctx);
     ctx.restore();
@@ -396,6 +658,26 @@
       if (cl.t - cl.delay > 0.32) clearing.splice(i, 1);
     }
     if (overT >= 0) overT += dt;
+    for (let i = blooms.length - 1; i >= 0; i--) {
+      const b = blooms[i];
+      const was = b.t;
+      b.t += dt;
+      if (!b.sprout && was < 0 && b.t >= 0) {
+        const lx = bx + ((b.k % N) + 0.5) * cell, ly = by + (Math.floor(b.k / N) + 0.5) * cell;
+        parts.emit(lx, ly, { count: 22, color: ['#ff7fc0', '#ffd0ea', '#ffe14d', '#ffffff'], speed: [80, 360], life: [0.5, 1.0], size: [cell * 0.04, cell * 0.09], drag: 2.2, gravity: 120 });
+      }
+      if (b.t > (b.sprout ? 0.5 : 0.9)) blooms.splice(i, 1);
+    }
+    if (E.state === 'title' && overT < 0) {
+      if (!bot) {
+        demoT -= dt;
+        if (demoT <= 0) { bot = botPick(); demoT = 0.5; }
+      } else {
+        bot.t += dt;
+        if (bot.t > 0.5 && tray[bot.i]) { const m = bot; bot = null; place(m.i, m.r0, m.c0, true); }
+        else if (!tray[bot.i]) bot = null;
+      }
+    }
     const k = 1 - Math.exp(-dt * 18);
     for (let i = 0; i < 3; i++) {
       const t = tray[i];
@@ -408,6 +690,11 @@
         ty = tl.y + (t.piece.h * cell) / 2;
         ts = cell;
         kk = Math.min(1, k * 2.2);
+      } else if (bot && bot.i === i) {
+        tx = bx + (bot.c0 + t.piece.w / 2) * cell;
+        ty = by + (bot.r0 + t.piece.h / 2) * cell;
+        ts = cell;
+        kk = Math.min(1, k * 0.75);
       }
       t.x += (tx - t.x) * kk;
       t.y += (ty - t.y) * kk;
@@ -419,6 +706,11 @@
     // A friendly face on the title-screen board.
     const art = ['........', '.##..##.', '.##..##.', '........', '#......#', '.#....#.', '..####..', '........'];
     for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (art[r][c] === '#') grid[r * N + c] = (r + c) % PALETTE.length;
+    lotus.clear();
+    blooms.length = 0;
+    lotus.add(1 * N + 1);
+    lotus.add(3 * N + 4);
+    refreshFits();
   }
 
   const game = {
@@ -430,7 +722,7 @@
         });
       }
       layout(E.view);
-      resetBoard();
+      resetBoard(true);
       makeDecor();
     },
     reset() {
@@ -438,7 +730,7 @@
       E.hud.score(0);
       E.hud.sub(`${E.t('best')}: ${E.store.get('best', 0)}`);
     },
-    onTitle() { resetBoard(); makeDecor(); },
+    onTitle() { resetBoard(true); makeDecor(); },
     resize(view) {
       layout(view);
       if (tray) tray.forEach((t, i) => { if (t) { t.x = slots[i].x; t.y = slots[i].y; t.s = trayCell; } });
