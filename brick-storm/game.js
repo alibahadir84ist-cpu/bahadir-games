@@ -5,20 +5,106 @@
 
   E.addStrings({
     en: {
-      tagline: 'Break every brick',
-      howto: 'Move the paddle with the <b>mouse</b> or <b>← →</b>. <b>Click</b> or press <b>Space</b> to launch.<br>Catch the falling capsules for power-ups.',
-      howtoTouch: '<b>Drag your finger</b> to move the paddle. <b>Tap</b> to launch.<br>Catch the falling capsules for power-ups.',
+      tagline: 'Break bricks · Catch the lightning',
+      howto: 'Move the paddle with the <b>mouse</b> or <b>← →</b>. <b>Click</b> or press <b>Space</b> to launch.<br>Catch the <b>lightning</b> with your paddle: your ball gets charged and zaps nearby bricks!',
+      howtoTouch: '<b>Drag your finger</b> to move the paddle. <b>Tap</b> to launch.<br>Catch the <b>lightning</b> with your paddle: your ball gets charged and zaps nearby bricks!',
+      charged: '⚡ Charged!',
       level: 'Level', levelDone: 'Level {n} complete!', nextLevel: 'NEXT LEVEL',
       tapLaunch: 'Click / Space to launch', tapLaunchTouch: 'Tap to launch',
       bonus: 'Level bonus',
     },
     tr: {
-      tagline: 'Bütün tuğlaları kır',
-      howto: 'Raketi <b>fare</b> ya da <b>← →</b> ile oynat. Topu atmak için <b>tıkla</b> ya da <b>Boşluk</b>.<br>Güç kazanmak için düşen kapsülleri yakala.',
-      howtoTouch: 'Raketi <b>parmağını sürükleyerek</b> oynat. Topu atmak için <b>dokun</b>.<br>Güç kazanmak için düşen kapsülleri yakala.',
+      tagline: 'Tuğlaları kır · Yıldırımı yakala',
+      howto: 'Raketi <b>fare</b> ya da <b>← →</b> ile oynat. Topu atmak için <b>tıkla</b> ya da <b>Boşluk</b>.<br><b>Yıldırımı</b> raketinle yakala: top elektrik yüklenir ve yakındaki tuğlaları çarpar!',
+      howtoTouch: 'Raketi <b>parmağını sürükleyerek</b> oynat. Topu atmak için <b>dokun</b>.<br><b>Yıldırımı</b> raketinle yakala: top elektrik yüklenir ve yakındaki tuğlaları çarpar!',
+      charged: '⚡ Yüklendi!',
       level: 'Seviye', levelDone: '{n}. seviye tamam!', nextLevel: 'SONRAKİ SEVİYE',
       tapLaunch: 'Atmak için tıkla / Boşluk', tapLaunchTouch: 'Atmak için dokun',
       bonus: 'Seviye bonusu',
+    },
+    es: {
+      tagline: "Rompe ladrillos · Atrapa el rayo",
+      charged: "⚡ ¡Cargada!",
+      level: "Nivel",
+      levelDone: "¡Nivel {n} completado!",
+      nextLevel: "SIGUIENTE NIVEL",
+      tapLaunch: "Clic / Espacio para lanzar",
+      tapLaunchTouch: "Toca para lanzar",
+      bonus: "Bonus de nivel",
+      howto: "Mueve la pala con el <b>ratón</b> o <b>← →</b>. Haz <b>clic</b> o pulsa <b>Espacio</b> para lanzar.<br>¡Atrapa el <b>rayo</b> con la pala: tu bola se electrifica y fulmina los ladrillos cercanos!",
+      howtoTouch: "<b>Desliza el dedo</b> para mover la pala. <b>Toca</b> para lanzar.<br>¡Atrapa el <b>rayo</b> con la pala: tu bola se electrifica y fulmina los ladrillos cercanos!",
+    },
+    pt: {
+      tagline: "Quebre tijolos · Pegue o raio",
+      charged: "⚡ Carregada!",
+      level: "Fase",
+      levelDone: "Fase {n} concluída!",
+      nextLevel: "PRÓXIMA FASE",
+      tapLaunch: "Clique / Espaço para lançar",
+      tapLaunchTouch: "Toque para lançar",
+      bonus: "Bônus da fase",
+      howto: "Mova a raquete com o <b>mouse</b> ou <b>← →</b>. <b>Clique</b> ou aperte <b>Espaço</b> para lançar.<br>Pegue o <b>raio</b> com a raquete: a bola fica eletrificada e atinge os tijolos próximos!",
+      howtoTouch: "<b>Arraste o dedo</b> para mover a raquete. <b>Toque</b> para lançar.<br>Pegue o <b>raio</b> com a raquete: a bola fica eletrificada e atinge os tijolos próximos!",
+    },
+    de: {
+      tagline: "Steine zerschlagen · Blitze fangen",
+      charged: "⚡ Geladen!",
+      level: "Level",
+      levelDone: "Level {n} geschafft!",
+      nextLevel: "NÄCHSTES LEVEL",
+      tapLaunch: "Klick / Leertaste zum Abschießen",
+      tapLaunchTouch: "Tippen zum Abschießen",
+      bonus: "Level-Bonus",
+      howto: "Bewege den Schläger mit der <b>Maus</b> oder <b>← →</b>. <b>Klicke</b> oder drücke die <b>Leertaste</b> zum Abschießen.<br>Fange den <b>Blitz</b> mit dem Schläger: Dein Ball wird geladen und schockt Steine in der Nähe!",
+      howtoTouch: "<b>Wische mit dem Finger</b>, um den Schläger zu bewegen. <b>Tippe</b> zum Abschießen.<br>Fange den <b>Blitz</b> mit dem Schläger: Dein Ball wird geladen und schockt Steine in der Nähe!",
+    },
+    fr: {
+      tagline: "Casse les briques · Attrape la foudre",
+      charged: "⚡ Chargée !",
+      level: "Niveau",
+      levelDone: "Niveau {n} terminé !",
+      nextLevel: "NIVEAU SUIVANT",
+      tapLaunch: "Clic / Espace pour lancer",
+      tapLaunchTouch: "Touche pour lancer",
+      bonus: "Bonus de niveau",
+      howto: "Déplace la raquette avec la <b>souris</b> ou <b>← →</b>. <b>Clique</b> ou appuie sur <b>Espace</b> pour lancer.<br>Attrape la <b>foudre</b> avec ta raquette : ta balle se charge et électrocute les briques voisines !",
+      howtoTouch: "<b>Fais glisser ton doigt</b> pour déplacer la raquette. <b>Touche</b> pour lancer.<br>Attrape la <b>foudre</b> avec ta raquette : ta balle se charge et électrocute les briques voisines !",
+    },
+    it: {
+      tagline: "Rompi i mattoni · Cattura il fulmine",
+      charged: "⚡ Carica!",
+      level: "Livello",
+      levelDone: "Livello {n} completato!",
+      nextLevel: "LIVELLO SUCCESSIVO",
+      tapLaunch: "Clic / Spazio per lanciare",
+      tapLaunchTouch: "Tocca per lanciare",
+      bonus: "Bonus livello",
+      howto: "Muovi la racchetta con il <b>mouse</b> o <b>← →</b>. <b>Clicca</b> o premi <b>Spazio</b> per lanciare.<br>Cattura il <b>fulmine</b> con la racchetta: la palla si carica e folgora i mattoni vicini!",
+      howtoTouch: "<b>Trascina il dito</b> per muovere la racchetta. <b>Tocca</b> per lanciare.<br>Cattura il <b>fulmine</b> con la racchetta: la palla si carica e folgora i mattoni vicini!",
+    },
+    pl: {
+      tagline: "Rozbijaj cegły · Łap błyskawice",
+      charged: "⚡ Naładowana!",
+      level: "Poziom",
+      levelDone: "Poziom {n} ukończony!",
+      nextLevel: "NASTĘPNY POZIOM",
+      tapLaunch: "Klik / Spacja, aby wystrzelić",
+      tapLaunchTouch: "Dotknij, aby wystrzelić",
+      bonus: "Bonus za poziom",
+      howto: "Poruszaj paletką <b>myszą</b> lub <b>← →</b>. <b>Kliknij</b> lub naciśnij <b>Spację</b>, aby wystrzelić.<br>Złap <b>błyskawicę</b> paletką: piłka się naładuje i porazi pobliskie cegły!",
+      howtoTouch: "<b>Przesuwaj palcem</b>, aby ruszać paletką. <b>Dotknij</b>, aby wystrzelić.<br>Złap <b>błyskawicę</b> paletką: piłka się naładuje i porazi pobliskie cegły!",
+    },
+    ru: {
+      tagline: "Ломай кирпичи · Лови молнию",
+      charged: "⚡ Заряжен!",
+      level: "Уровень",
+      levelDone: "Уровень {n} пройден!",
+      nextLevel: "СЛЕДУЮЩИЙ УРОВЕНЬ",
+      tapLaunch: "Клик / Пробел — запуск",
+      tapLaunchTouch: "Коснись для запуска",
+      bonus: "Бонус уровня",
+      howto: "Двигай платформу <b>мышью</b> или <b>← →</b>. <b>Кликни</b> или нажми <b>Пробел</b>, чтобы запустить мяч.<br>Поймай <b>молнию</b> платформой: мяч зарядится и будет бить током соседние кирпичи!",
+      howtoTouch: "<b>Веди пальцем</b>, чтобы двигать платформу. <b>Коснись</b>, чтобы запустить мяч.<br>Поймай <b>молнию</b> платформой: мяч зарядится и будет бить током соседние кирпичи!",
     },
   });
 
@@ -62,6 +148,9 @@
   let ox = 0, oy = 0;
   let paddle, balls, bricks, caps, lives, level, score, combo, baseSpeed, speed;
   let wideT, slowT, fireT, clearT, bolt, flash, boltT, touchLastX;
+  let strike, strikeT, chargeT, arcs;
+  const CHARGE_TIME = 9;
+  const VOLT = '#fff27a';
 
   // ------------------------------------------------------------------ sfx
   const sfx = {
@@ -78,6 +167,13 @@
     lose() { [392, 311, 233].forEach((f, i) => E.audio.tone({ f, dur: 0.22, type: 'sawtooth', vol: 0.1, delay: i * 0.12 })); },
     launch() { E.audio.tone({ f: 300, f2: 700, dur: 0.12, type: 'triangle', vol: 0.12 }); },
     thunder() { E.audio.noise({ filter: 'lowpass', freq: 260, freq2: 60, dur: 0.9, vol: 0.12 }); },
+    warn() { E.audio.tone({ f: 1400, f2: 1700, dur: 0.08, type: 'square', vol: 0.03 }); },
+    strike(caught) {
+      E.audio.noise({ filter: 'highpass', freq: 900, dur: 0.18, vol: 0.3 });
+      E.audio.noise({ filter: 'lowpass', freq: 700, freq2: 50, dur: 0.9, vol: 0.3 });
+      if (caught) [880, 1320, 1760].forEach((f, i) => E.audio.tone({ f, dur: 0.16, type: 'sawtooth', vol: 0.05, delay: 0.05 + i * 0.05 }));
+    },
+    zap() { E.audio.noise({ filter: 'bandpass', freq: 3500, q: 4, dur: 0.07, vol: 0.12 }); },
   };
 
   function buildSong() {
@@ -138,6 +234,10 @@
     speed = baseSpeed;
     combo = 0;
     paddle.w = PAD_W;
+    strike = null;
+    strikeT = n === 1 ? 4 : E.rand(5, 8);
+    chargeT = 0;
+    arcs = [];
     newBallOnPaddle();
     updateHud();
   }
@@ -201,7 +301,67 @@
     }
     speed = Math.min(baseSpeed + 260, speed + 4);
     if (br.hp <= 0) destroyBrick(br, demo);
+    if (chargeT > 0) zapFrom(br, demo);
     updateHud();
+  }
+
+  // Charged ball: every brick hit arcs to the two nearest bricks.
+  function zapFrom(br, demo) {
+    const cx = br.x + BW / 2, cy = br.y + BH / 2;
+    const near = [];
+    for (const o of bricks) {
+      if (o === br || o.dead || o.type === 'steel') continue;
+      const d = Math.hypot(o.x + BW / 2 - cx, o.y + BH / 2 - cy);
+      if (d < 190) near.push([d, o]);
+    }
+    near.sort((a, b) => a[0] - b[0]);
+    for (const [, o] of near.slice(0, 2)) {
+      arcs.push({ x1: cx, y1: cy, x2: o.x + BW / 2, y2: o.y + BH / 2, t: 0.22 });
+      o.hp -= 1;
+      o.flash = 0.1;
+      o.shake = 1;
+      if (!demo) score += 10;
+      if (o.hp <= 0) destroyBrick(o, demo);
+    }
+    if (near.length && !demo) sfx.zap();
+  }
+
+  function stepStorm(dt, demo) {
+    chargeT = Math.max(0, chargeT - dt);
+    for (const a of arcs) a.t -= dt;
+    arcs = arcs.filter((a) => a.t > 0);
+    if (!strike) {
+      if (demo || balls.some((b) => !b.stuck)) strikeT -= dt;
+      if (strikeT <= 0 && clearT < 0) {
+        const px = E.clamp(paddle.x + E.rand(-260, 260), 70, AW - 70);
+        strike = { x: px, warn: 1.5, bolt: 0, pts: null, beep: 0 };
+      }
+      return;
+    }
+    if (strike.warn > 0) {
+      strike.warn -= dt;
+      strike.beep -= dt;
+      if (strike.beep <= 0 && !demo) { sfx.warn(); strike.beep = 0.3; }
+      if (strike.warn <= 0) {
+        const pts = [];
+        let x = strike.x;
+        for (let y = TOP - 8; y < PAD_Y; y += 34) { pts.push(x, y); x = E.clamp(x + E.rand(-22, 22), strike.x - 30, strike.x + 30); }
+        pts.push(strike.x, PAD_Y - PAD_H / 2);
+        strike.pts = pts;
+        strike.bolt = 0.4;
+        const caught = Math.abs(paddle.x - strike.x) < paddle.w / 2 + 22;
+        flash = Math.max(flash, caught ? 0.6 : 0.35);
+        parts.emit(strike.x, PAD_Y - PAD_H / 2, { count: caught ? 40 : 22, color: [VOLT, '#ffffff', '#b49bff'], speed: [120, 520], angle: -Math.PI / 2, spread: 2.6, life: [0.2, 0.6], size: [2, 4], shape: 'spark', drag: 2.5 });
+        if (caught) {
+          chargeT = CHARGE_TIME;
+          floaters.add(E.t('charged'), E.clamp(paddle.x, 170, AW - 170), PAD_Y - 70, { color: VOLT, size: 40, life: 1.2 });
+        }
+        if (!demo) { sfx.strike(caught); E.shake(caught ? 10 : 6, 0.3); }
+      }
+    } else {
+      strike.bolt -= dt;
+      if (strike.bolt <= 0) { strike = null; strikeT = E.rand(7, 11); }
+    }
   }
 
   function destroyBrick(br, demo) {
@@ -309,7 +469,7 @@
     E.shake(10, 0.35);
     flash = 0.5;
     caps = [];
-    wideT = slowT = fireT = 0;
+    wideT = slowT = fireT = chargeT = 0;
     speed = baseSpeed;
     combo = 0;
     updateHud();
@@ -343,7 +503,8 @@
     // paddle control
     if (demo) {
       const free = balls.filter((b) => !b.stuck);
-      if (free.length) {
+      if (strike && (strike.warn > 0 ? strike.warn < 1.1 : strike.bolt > 0.1)) paddle.tx = strike.x;
+      else if (free.length) {
         let low = free[0];
         for (const b of free) if (b.y > low.y && b.vy > 0) low = b;
         paddle.tx = low.x + Math.sin(E.time * 1.3) * paddle.w * 0.3;
@@ -356,6 +517,7 @@
     paddle.x += (paddle.tx - paddle.x) * Math.min(1, dt * 28);
     paddle.x = E.clamp(paddle.x, paddle.w / 2, AW - paddle.w / 2);
     paddle.squash *= Math.exp(-dt * 10);
+    stepStorm(dt, demo);
     // balls
     const eff = speed * (slowT > 0 ? 0.7 : 1);
     for (const b of balls) {
@@ -372,6 +534,7 @@
       b.trail.push(b.x, b.y);
       if (b.trail.length > 16) b.trail.splice(0, 2);
       if (fireT > 0 && Math.random() < 0.7) parts.emit(b.x, b.y, { count: 1, color: ['#ffcf6b', '#ff8a3d', '#ff4d2d'], speed: [10, 60], life: [0.2, 0.45], size: [3, 6] });
+      else if (chargeT > 0 && Math.random() < 0.5) parts.emit(b.x, b.y, { count: 1, color: [VOLT, '#ffffff'], speed: [40, 160], life: [0.08, 0.2], size: [1.5, 2.5], shape: 'spark' });
     }
     if (demo && balls.some((b) => b.stuck)) launch();
     balls = balls.filter((b) => !b.dead);
@@ -479,6 +642,92 @@
     }
   }
 
+  function jagged(ctx, x1, y1, x2, y2, segs, amp) {
+    ctx.moveTo(x1, y1);
+    const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy) || 1;
+    const nx = -dy / len, ny = dx / len;
+    for (let i = 1; i < segs; i++) {
+      const t = i / segs, o = (Math.random() * 2 - 1) * amp;
+      ctx.lineTo(x1 + dx * t + nx * o, y1 + dy * t + ny * o);
+    }
+    ctx.lineTo(x2, y2);
+  }
+
+  function drawStorm(ctx) {
+    if (!strike) return;
+    const x = strike.x;
+    if (strike.warn > 0) {
+      const urgency = 1 - strike.warn / 1.5;
+      const blink = 0.5 + 0.5 * Math.sin(E.time * (10 + urgency * 20));
+      const g = ctx.createLinearGradient(x - 40, 0, x + 40, 0);
+      g.addColorStop(0, 'rgba(255,242,122,0)');
+      g.addColorStop(0.5, `rgba(255,242,122,${0.08 + 0.22 * urgency * blink})`);
+      g.addColorStop(1, 'rgba(255,242,122,0)');
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.fillStyle = g;
+      ctx.fillRect(x - 40, TOP - 8, 80, PAD_Y - TOP + 8);
+      ctx.restore();
+      // storm cloud
+      ctx.save();
+      ctx.fillStyle = `rgba(150,130,230,${0.7 + 0.3 * blink})`;
+      for (const [ox2, oy2, r] of [[-26, 6, 18], [0, 0, 24], [26, 6, 18], [-12, 14, 16], [14, 14, 16]]) {
+        ctx.beginPath(); ctx.arc(x + ox2, TOP + 14 + oy2, r, 0, 6.283); ctx.fill();
+      }
+      ctx.restore();
+      // landing marker on the paddle line
+      ctx.save();
+      ctx.strokeStyle = VOLT;
+      ctx.globalAlpha = 0.4 + 0.6 * blink;
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.moveTo(x - 36, PAD_Y + 22); ctx.lineTo(x - 36, PAD_Y + 32); ctx.lineTo(x + 36, PAD_Y + 32); ctx.lineTo(x + 36, PAD_Y + 22);
+      ctx.stroke();
+      ctx.fillStyle = VOLT;
+      ctx.font = `900 26px ${E.FONT}`;
+      ctx.textAlign = 'center';
+      ctx.fillText('⚡', x, PAD_Y + 62);
+      ctx.restore();
+    } else if (strike.pts) {
+      const a = Math.min(1, strike.bolt * 5);
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      const p = strike.pts;
+      ctx.moveTo(p[0], p[1]);
+      for (let i = 2; i < p.length; i += 2) ctx.lineTo(p[i] + E.rand(-3, 3), p[i + 1]);
+      ctx.shadowColor = '#b49bff';
+      ctx.shadowBlur = 30;
+      ctx.strokeStyle = `rgba(190,170,255,${0.8 * a})`;
+      ctx.lineWidth = 14;
+      ctx.stroke();
+      ctx.shadowBlur = 0;
+      ctx.strokeStyle = `rgba(255,250,210,${a})`;
+      ctx.lineWidth = 5;
+      ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  function drawArcs(ctx) {
+    if (!arcs.length) return;
+    ctx.save();
+    ctx.globalCompositeOperation = 'lighter';
+    ctx.lineJoin = 'round';
+    for (const a of arcs) {
+      ctx.globalAlpha = Math.min(1, a.t * 6);
+      ctx.strokeStyle = VOLT;
+      ctx.lineWidth = 3;
+      ctx.shadowColor = VOLT;
+      ctx.shadowBlur = 12;
+      ctx.beginPath();
+      jagged(ctx, a.x1, a.y1, a.x2, a.y2, 6, 9);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
   function render(ctx, view) {
     const W = view.w, H = view.h;
     const bg = ctx.createLinearGradient(0, 0, 0, H);
@@ -521,7 +770,9 @@
     ctx.fillStyle = 'rgba(255,93,115,0.12)';
     ctx.fillRect(0, PAD_Y + 34, AW, 4);
 
+    drawStorm(ctx);
     for (const br of bricks) drawBrick(ctx, br);
+    drawArcs(ctx);
 
     for (const cp of caps) {
       const C = CAPS[cp.type];
@@ -545,16 +796,28 @@
     }
 
     const pw = paddle.w * (1 + paddle.squash * 0.08), ph = PAD_H * (1 - paddle.squash * 0.25);
+    const padCol = chargeT > 0 ? VOLT : wideT > 0 ? '#5de87a' : '#7ff3ff';
     ctx.save();
-    ctx.shadowColor = wideT > 0 ? '#5de87a' : '#7ff3ff';
-    ctx.shadowBlur = 22;
+    ctx.shadowColor = padCol;
+    ctx.shadowBlur = chargeT > 0 ? 30 : 22;
     const pg = ctx.createLinearGradient(0, PAD_Y - ph / 2, 0, PAD_Y + ph / 2);
     pg.addColorStop(0, '#ffffff');
-    pg.addColorStop(1, wideT > 0 ? '#5de87a' : '#7ff3ff');
+    pg.addColorStop(1, padCol);
     ctx.fillStyle = pg;
     E.roundRect(ctx, paddle.x - pw / 2, PAD_Y - ph / 2, pw, ph, ph / 2);
     ctx.fill();
     ctx.restore();
+    if (chargeT > 0) {
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.strokeStyle = VOLT;
+      ctx.lineWidth = 2;
+      ctx.globalAlpha = 0.8;
+      ctx.beginPath();
+      jagged(ctx, paddle.x - pw / 2, PAD_Y - ph / 2 - 3, paddle.x + pw / 2, PAD_Y - ph / 2 - 3, 8, 6);
+      ctx.stroke();
+      ctx.restore();
+    }
 
     ctx.save();
     ctx.globalCompositeOperation = 'lighter';
@@ -562,16 +825,16 @@
       const tr = b.trail;
       for (let i = 0; i < tr.length; i += 2) {
         ctx.globalAlpha = (i / tr.length) * 0.35;
-        ctx.fillStyle = fireT > 0 ? '#ff8a3d' : '#7ff3ff';
+        ctx.fillStyle = fireT > 0 ? '#ff8a3d' : chargeT > 0 ? VOLT : '#7ff3ff';
         ctx.beginPath(); ctx.arc(tr[i], tr[i + 1], R * (0.4 + (i / tr.length) * 0.6), 0, 6.283); ctx.fill();
       }
     }
     ctx.restore();
     for (const b of balls) {
       ctx.save();
-      ctx.shadowColor = fireT > 0 ? '#ff8a3d' : '#ffffff';
-      ctx.shadowBlur = 18;
-      ctx.fillStyle = fireT > 0 ? '#ffd28a' : '#ffffff';
+      ctx.shadowColor = fireT > 0 ? '#ff8a3d' : chargeT > 0 ? VOLT : '#ffffff';
+      ctx.shadowBlur = chargeT > 0 ? 26 : 18;
+      ctx.fillStyle = fireT > 0 ? '#ffd28a' : chargeT > 0 ? '#fffbd0' : '#ffffff';
       ctx.beginPath(); ctx.arc(b.x, b.y, R, 0, 6.283); ctx.fill();
       ctx.restore();
     }
@@ -589,11 +852,11 @@
       ctx.restore();
     }
     let ey = PAD_Y + 60;
-    for (const [t, type, max] of [[wideT, 'wide', 12], [slowT, 'slow', 10], [fireT, 'fire', 8]]) {
+    for (const [t, type, max] of [[chargeT, 'volt', CHARGE_TIME], [wideT, 'wide', 12], [slowT, 'slow', 10], [fireT, 'fire', 8]]) {
       if (t <= 0) continue;
       ctx.fillStyle = 'rgba(255,255,255,0.12)';
       ctx.fillRect(AW / 2 - 100, ey, 200, 6);
-      ctx.fillStyle = CAPS[type].color;
+      ctx.fillStyle = type === 'volt' ? VOLT : CAPS[type].color;
       ctx.fillRect(AW / 2 - 100, ey, (200 * t) / max, 6);
       ey += 12;
     }

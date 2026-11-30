@@ -53,12 +53,114 @@
       paused: 'Duraklatıldı', gameOver: 'Oyun Bitti', score: 'Skor', best: 'En İyi', newBest: 'YENİ REKOR!',
       pause: 'Duraklat', sound: 'Ses',
     },
+    es: {
+      play: "JUGAR",
+      retry: "JUGAR DE NUEVO",
+      resume: "CONTINUAR",
+      menu: "Menú",
+      next: "CONTINUAR",
+      paused: "Pausa",
+      gameOver: "Fin del juego",
+      score: "Puntos",
+      best: "Récord",
+      newBest: "¡NUEVO RÉCORD!",
+      pause: "Pausa",
+      sound: "Sonido",
+    },
+    pt: {
+      play: "JOGAR",
+      retry: "JOGAR DE NOVO",
+      resume: "CONTINUAR",
+      menu: "Menu",
+      next: "CONTINUAR",
+      paused: "Pausado",
+      gameOver: "Fim de jogo",
+      score: "Pontos",
+      best: "Recorde",
+      newBest: "NOVO RECORDE!",
+      pause: "Pausar",
+      sound: "Som",
+    },
+    de: {
+      play: "SPIELEN",
+      retry: "NOCHMAL",
+      resume: "WEITER",
+      menu: "Menü",
+      next: "WEITER",
+      paused: "Pause",
+      gameOver: "Spiel vorbei",
+      score: "Punkte",
+      best: "Rekord",
+      newBest: "NEUER REKORD!",
+      pause: "Pause",
+      sound: "Ton",
+    },
+    fr: {
+      play: "JOUER",
+      retry: "REJOUER",
+      resume: "REPRENDRE",
+      menu: "Menu",
+      next: "CONTINUER",
+      paused: "Pause",
+      gameOver: "Partie terminée",
+      score: "Score",
+      best: "Record",
+      newBest: "NOUVEAU RECORD !",
+      pause: "Pause",
+      sound: "Son",
+    },
+    it: {
+      play: "GIOCA",
+      retry: "RIGIOCA",
+      resume: "RIPRENDI",
+      menu: "Menu",
+      next: "CONTINUA",
+      paused: "In pausa",
+      gameOver: "Partita finita",
+      score: "Punti",
+      best: "Record",
+      newBest: "NUOVO RECORD!",
+      pause: "Pausa",
+      sound: "Audio",
+    },
+    pl: {
+      play: "GRAJ",
+      retry: "ZAGRAJ PONOWNIE",
+      resume: "WZNÓW",
+      menu: "Menu",
+      next: "DALEJ",
+      paused: "Pauza",
+      gameOver: "Koniec gry",
+      score: "Wynik",
+      best: "Rekord",
+      newBest: "NOWY REKORD!",
+      pause: "Pauza",
+      sound: "Dźwięk",
+    },
+    ru: {
+      play: "ИГРАТЬ",
+      retry: "ЕЩЁ РАЗ",
+      resume: "ПРОДОЛЖИТЬ",
+      menu: "Меню",
+      next: "ДАЛЕЕ",
+      paused: "Пауза",
+      gameOver: "Игра окончена",
+      score: "Очки",
+      best: "Рекорд",
+      newBest: "НОВЫЙ РЕКОРД!",
+      pause: "Пауза",
+      sound: "Звук",
+    },
   };
-  const navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').toLowerCase();
-  E.lang = navLang.indexOf('tr') === 0 ? 'tr' : 'en';
-  const qLang = params.get('lang');
-  if (qLang === 'tr' || qLang === 'en') E.lang = qLang;
-  const strings = { en: Object.assign({}, BASE.en), tr: Object.assign({}, BASE.tr) };
+  const LANGS = Object.keys(BASE);
+  const pickLang = (l) => { const k = String(l || '').toLowerCase().slice(0, 2); return LANGS.indexOf(k) >= 0 ? k : null; };
+  E.lang = 'en';
+  const navLangs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+  for (const l of navLangs) { const k = pickLang(l); if (k) { E.lang = k; break; } }
+  const qLang = pickLang(params.get('lang'));
+  if (qLang) E.lang = qLang;
+  const strings = {};
+  LANGS.forEach((l) => { strings[l] = Object.assign({}, BASE[l]); });
   E.addStrings = (dict) => {
     Object.keys(dict).forEach((l) => { strings[l] = Object.assign(strings[l] || {}, dict[l]); });
   };
@@ -320,6 +422,7 @@
       }
     }
     draw(ctx) {
+      if (E.hideText) return; // set by the thumbnail recorder for text-free captures
       ctx.save();
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';

@@ -5,9 +5,10 @@
 
   E.addStrings({
     en: {
-      tagline: 'Defend the planet · Survive the waves',
-      howto: '<b>Aim</b> with the <b>mouse</b> or <b>← →</b>. The cannon fires on its own.<br>Keep meteors off the shield and pick an upgrade after every wave.',
-      howtoTouch: '<b>Drag your finger</b> to aim. The cannon fires on its own.<br>Keep meteors off the shield and pick an upgrade after every wave.',
+      tagline: 'Defend the planet · Unleash the Nova',
+      howto: '<b>Aim</b> with the <b>mouse</b> or <b>← →</b>. The cannon fires on its own.<br>Kills charge the <b>Nova</b>: press <b>Space</b> to blast every meteor back. Pick an upgrade after each wave.',
+      howtoTouch: '<b>Drag your finger</b> to aim. The cannon fires on its own.<br>Kills charge the <b>Nova</b>: tap <b>⚡</b> to blast every meteor back. Pick an upgrade after each wave.',
+      novaReady: 'Nova ready! Press Space', novaReadyTouch: 'Nova ready! Tap ⚡',
       wave: 'Wave', waveCleared: 'Wave {n} cleared!', chooseUpgrade: 'Choose an upgrade',
       u_rapid: 'Rapid Fire', d_rapid: 'Fire rate +25%',
       u_power: 'Heavy Rounds', d_power: 'Damage +1',
@@ -19,9 +20,10 @@
       u_velocity: 'Fast Rounds', d_velocity: 'Bullet speed +25%',
     },
     tr: {
-      tagline: 'Gezegeni koru · Dalgaları atlat',
-      howto: '<b>Fareyle</b> ya da <b>← →</b> ile nişan al. Top kendi kendine ateş eder.<br>Göktaşlarını kalkandan uzak tut, her dalgadan sonra bir güçlendirme seç.',
-      howtoTouch: '<b>Parmağını sürükleyerek</b> nişan al. Top kendi kendine ateş eder.<br>Göktaşlarını kalkandan uzak tut, her dalgadan sonra bir güçlendirme seç.',
+      tagline: 'Gezegeni koru · Nova\'yı patlat',
+      howto: '<b>Fareyle</b> ya da <b>← →</b> ile nişan al. Top kendi kendine ateş eder.<br>Vurdukların <b>Nova</b>\'yı doldurur: <b>Boşluk</b>\'a bas, bütün göktaşlarını geri savur. Her dalgadan sonra bir güçlendirme seç.',
+      howtoTouch: '<b>Parmağını sürükleyerek</b> nişan al. Top kendi kendine ateş eder.<br>Vurdukların <b>Nova</b>\'yı doldurur: <b>⚡</b>\'ye dokun, bütün göktaşlarını geri savur. Her dalgadan sonra bir güçlendirme seç.',
+      novaReady: 'Nova hazır! Boşluk\'a bas', novaReadyTouch: 'Nova hazır! ⚡\'ye dokun',
       wave: 'Dalga', waveCleared: '{n}. dalga temizlendi!', chooseUpgrade: 'Bir güçlendirme seç',
       u_rapid: 'Seri Atış', d_rapid: 'Atış hızı +%25',
       u_power: 'Ağır Mermi', d_power: 'Hasar +1',
@@ -31,6 +33,188 @@
       u_repair: 'Onarım', d_repair: 'Kalkan +2',
       u_maxhp: 'Güçlü Kalkan', d_maxhp: 'Maksimum kalkan +1',
       u_velocity: 'Hızlı Mermi', d_velocity: 'Mermi hızı +%25',
+    },
+    es: {
+      tagline: "Defiende el planeta · Desata la Nova",
+      novaReady: "¡Nova lista! Pulsa Espacio",
+      novaReadyTouch: "¡Nova lista! Toca ⚡",
+      wave: "Oleada",
+      waveCleared: "¡Oleada {n} superada!",
+      chooseUpgrade: "Elige una mejora",
+      howto: "<b>Apunta</b> con el <b>ratón</b> o <b>← →</b>. El cañón dispara solo.<br>Cada meteorito destruido carga la <b>Nova</b>: pulsa <b>Espacio</b> para repelerlos a todos. Elige una mejora tras cada oleada.",
+      howtoTouch: "<b>Desliza el dedo</b> para apuntar. El cañón dispara solo.<br>Cada meteorito destruido carga la <b>Nova</b>: toca <b>⚡</b> para repelerlos a todos. Elige una mejora tras cada oleada.",
+      u_rapid: "Fuego rápido",
+      d_rapid: "Cadencia +25%",
+      u_power: "Balas pesadas",
+      d_power: "Daño +1",
+      u_spread: "Disparo múltiple",
+      d_spread: "+1 bala por disparo",
+      u_pierce: "Perforación",
+      d_pierce: "Las balas atraviesan +1 roca",
+      u_drone: "Dron",
+      d_drone: "Un dron en órbita se une a la lucha",
+      u_repair: "Reparar",
+      d_repair: "Escudo +2",
+      u_maxhp: "Escudo mayor",
+      d_maxhp: "Escudo máximo +1",
+      u_velocity: "Balas veloces",
+      d_velocity: "Velocidad de bala +25%",
+    },
+    pt: {
+      tagline: "Defenda o planeta · Solte a Nova",
+      novaReady: "Nova pronta! Aperte Espaço",
+      novaReadyTouch: "Nova pronta! Toque em ⚡",
+      wave: "Onda",
+      waveCleared: "Onda {n} concluída!",
+      chooseUpgrade: "Escolha uma melhoria",
+      howto: "<b>Mire</b> com o <b>mouse</b> ou <b>← →</b>. O canhão atira sozinho.<br>Cada meteoro destruído carrega a <b>Nova</b>: aperte <b>Espaço</b> para empurrar todos para longe. Escolha uma melhoria após cada onda.",
+      howtoTouch: "<b>Arraste o dedo</b> para mirar. O canhão atira sozinho.<br>Cada meteoro destruído carrega a <b>Nova</b>: toque em <b>⚡</b> para empurrar todos para longe. Escolha uma melhoria após cada onda.",
+      u_rapid: "Tiro rápido",
+      d_rapid: "Cadência +25%",
+      u_power: "Balas pesadas",
+      d_power: "Dano +1",
+      u_spread: "Tiro múltiplo",
+      d_spread: "+1 bala por tiro",
+      u_pierce: "Perfuração",
+      d_pierce: "Balas atravessam +1 rocha",
+      u_drone: "Drone",
+      d_drone: "Um drone em órbita entra na luta",
+      u_repair: "Reparo",
+      d_repair: "Escudo +2",
+      u_maxhp: "Escudo maior",
+      d_maxhp: "Escudo máximo +1",
+      u_velocity: "Balas velozes",
+      d_velocity: "Velocidade da bala +25%",
+    },
+    de: {
+      tagline: "Verteidige den Planeten · Entfessle die Nova",
+      novaReady: "Nova bereit! Leertaste drücken",
+      novaReadyTouch: "Nova bereit! Tippe auf ⚡",
+      wave: "Welle",
+      waveCleared: "Welle {n} geschafft!",
+      chooseUpgrade: "Wähle ein Upgrade",
+      howto: "<b>Ziele</b> mit der <b>Maus</b> oder <b>← →</b>. Die Kanone feuert von selbst.<br>Zerstörte Meteore laden die <b>Nova</b>: Drücke die <b>Leertaste</b>, um alle zurückzuschleudern. Wähle nach jeder Welle ein Upgrade.",
+      howtoTouch: "<b>Wische mit dem Finger</b>, um zu zielen. Die Kanone feuert von selbst.<br>Zerstörte Meteore laden die <b>Nova</b>: Tippe auf <b>⚡</b>, um alle zurückzuschleudern. Wähle nach jeder Welle ein Upgrade.",
+      u_rapid: "Schnellfeuer",
+      d_rapid: "Feuerrate +25%",
+      u_power: "Schwere Geschosse",
+      d_power: "Schaden +1",
+      u_spread: "Mehrfachschuss",
+      d_spread: "+1 Geschoss pro Schuss",
+      u_pierce: "Durchschlag",
+      d_pierce: "Geschosse durchdringen +1 Fels",
+      u_drone: "Drohne",
+      d_drone: "Eine Drohne kämpft im Orbit mit",
+      u_repair: "Reparatur",
+      d_repair: "Schild +2",
+      u_maxhp: "Größerer Schild",
+      d_maxhp: "Max. Schild +1",
+      u_velocity: "Schnelle Geschosse",
+      d_velocity: "Geschosstempo +25%",
+    },
+    fr: {
+      tagline: "Défends la planète · Libère la Nova",
+      novaReady: "Nova prête ! Appuie sur Espace",
+      novaReadyTouch: "Nova prête ! Touche ⚡",
+      wave: "Vague",
+      waveCleared: "Vague {n} terminée !",
+      chooseUpgrade: "Choisis une amélioration",
+      howto: "<b>Vise</b> avec la <b>souris</b> ou <b>← →</b>. Le canon tire tout seul.<br>Chaque météore détruit charge la <b>Nova</b> : appuie sur <b>Espace</b> pour tous les repousser. Choisis une amélioration après chaque vague.",
+      howtoTouch: "<b>Fais glisser ton doigt</b> pour viser. Le canon tire tout seul.<br>Chaque météore détruit charge la <b>Nova</b> : touche <b>⚡</b> pour tous les repousser. Choisis une amélioration après chaque vague.",
+      u_rapid: "Tir rapide",
+      d_rapid: "Cadence +25 %",
+      u_power: "Obus lourds",
+      d_power: "Dégâts +1",
+      u_spread: "Tir multiple",
+      d_spread: "+1 projectile par tir",
+      u_pierce: "Perforant",
+      d_pierce: "Les tirs traversent +1 roche",
+      u_drone: "Drone",
+      d_drone: "Un drone en orbite rejoint le combat",
+      u_repair: "Réparation",
+      d_repair: "Bouclier +2",
+      u_maxhp: "Grand bouclier",
+      d_maxhp: "Bouclier max +1",
+      u_velocity: "Tirs véloces",
+      d_velocity: "Vitesse des tirs +25 %",
+    },
+    it: {
+      tagline: "Difendi il pianeta · Scatena la Nova",
+      novaReady: "Nova pronta! Premi Spazio",
+      novaReadyTouch: "Nova pronta! Tocca ⚡",
+      wave: "Ondata",
+      waveCleared: "Ondata {n} superata!",
+      chooseUpgrade: "Scegli un potenziamento",
+      howto: "<b>Mira</b> con il <b>mouse</b> o <b>← →</b>. Il cannone spara da solo.<br>Ogni meteora distrutta carica la <b>Nova</b>: premi <b>Spazio</b> per respingerle tutte. Scegli un potenziamento dopo ogni ondata.",
+      howtoTouch: "<b>Trascina il dito</b> per mirare. Il cannone spara da solo.<br>Ogni meteora distrutta carica la <b>Nova</b>: tocca <b>⚡</b> per respingerle tutte. Scegli un potenziamento dopo ogni ondata.",
+      u_rapid: "Fuoco rapido",
+      d_rapid: "Cadenza +25%",
+      u_power: "Colpi pesanti",
+      d_power: "Danno +1",
+      u_spread: "Colpo multiplo",
+      d_spread: "+1 proiettile per colpo",
+      u_pierce: "Perforante",
+      d_pierce: "I colpi trapassano +1 roccia",
+      u_drone: "Drone",
+      d_drone: "Un drone in orbita si unisce alla lotta",
+      u_repair: "Riparazione",
+      d_repair: "Scudo +2",
+      u_maxhp: "Scudo più grande",
+      d_maxhp: "Scudo massimo +1",
+      u_velocity: "Colpi veloci",
+      d_velocity: "Velocità colpi +25%",
+    },
+    pl: {
+      tagline: "Broń planety · Uwolnij Novę",
+      novaReady: "Nova gotowa! Naciśnij Spację",
+      novaReadyTouch: "Nova gotowa! Dotknij ⚡",
+      wave: "Fala",
+      waveCleared: "Fala {n} pokonana!",
+      chooseUpgrade: "Wybierz ulepszenie",
+      howto: "<b>Celuj</b> <b>myszą</b> lub <b>← →</b>. Działo strzela samo.<br>Zniszczone meteory ładują <b>Novę</b>: naciśnij <b>Spację</b>, aby odrzucić je wszystkie. Po każdej fali wybierz ulepszenie.",
+      howtoTouch: "<b>Przesuwaj palcem</b>, aby celować. Działo strzela samo.<br>Zniszczone meteory ładują <b>Novę</b>: dotknij <b>⚡</b>, aby odrzucić je wszystkie. Po każdej fali wybierz ulepszenie.",
+      u_rapid: "Szybki ogień",
+      d_rapid: "Szybkostrzelność +25%",
+      u_power: "Ciężkie pociski",
+      d_power: "Obrażenia +1",
+      u_spread: "Wielostrzał",
+      d_spread: "+1 pocisk na strzał",
+      u_pierce: "Przebicie",
+      d_pierce: "Pociski przebijają +1 skałę",
+      u_drone: "Dron",
+      d_drone: "Dron na orbicie dołącza do walki",
+      u_repair: "Naprawa",
+      d_repair: "Tarcza +2",
+      u_maxhp: "Większa tarcza",
+      d_maxhp: "Maks. tarcza +1",
+      u_velocity: "Szybkie pociski",
+      d_velocity: "Prędkość pocisków +25%",
+    },
+    ru: {
+      tagline: "Защити планету · Выпусти Нову",
+      novaReady: "Нова готова! Жми Пробел",
+      novaReadyTouch: "Нова готова! Жми ⚡",
+      wave: "Волна",
+      waveCleared: "Волна {n} пройдена!",
+      chooseUpgrade: "Выбери улучшение",
+      howto: "<b>Целься</b> <b>мышью</b> или <b>← →</b>. Пушка стреляет сама.<br>Сбитые метеориты заряжают <b>Нову</b>: нажми <b>Пробел</b>, чтобы отбросить их все. После каждой волны выбирай улучшение.",
+      howtoTouch: "<b>Веди пальцем</b>, чтобы целиться. Пушка стреляет сама.<br>Сбитые метеориты заряжают <b>Нову</b>: нажми <b>⚡</b>, чтобы отбросить их все. После каждой волны выбирай улучшение.",
+      u_rapid: "Скорострельность",
+      d_rapid: "Темп стрельбы +25%",
+      u_power: "Тяжёлые снаряды",
+      d_power: "Урон +1",
+      u_spread: "Мультивыстрел",
+      d_spread: "+1 снаряд за выстрел",
+      u_pierce: "Пробивание",
+      d_pierce: "Снаряды пробивают +1 камень",
+      u_drone: "Дрон",
+      d_drone: "К бою присоединяется орбитальный дрон",
+      u_repair: "Ремонт",
+      d_repair: "Щит +2",
+      u_maxhp: "Большой щит",
+      d_maxhp: "Макс. щит +1",
+      u_velocity: "Быстрые снаряды",
+      d_velocity: "Скорость снарядов +25%",
     },
   });
 
@@ -67,6 +251,8 @@
 
   let zoom = 1, hw = 640, hh = 360, spawnD = 800;
   let st; // run state
+  let novaBtn = null, novaShown = -1;
+  const NOVA_SPEED = 1300;
 
   // ------------------------------------------------------------------ sfx
   const sfx = {
@@ -87,6 +273,12 @@
       E.audio.noise({ filter: 'lowpass', freq: 2500, freq2: 60, dur: 0.9, vol: 0.5 });
       E.audio.tone({ f: 110, f2: 25, dur: 0.9, type: 'sawtooth', vol: 0.2 });
     },
+    nova() {
+      E.audio.tone({ f: 90, f2: 900, dur: 0.5, type: 'sawtooth', vol: 0.12 });
+      E.audio.tone({ f: 60, f2: 30, dur: 0.7, type: 'sine', vol: 0.4 });
+      E.audio.noise({ filter: 'bandpass', freq: 600, freq2: 5000, q: 0.7, dur: 0.7, vol: 0.3 });
+    },
+    novaReady() { [784, 1175, 1568].forEach((f, i) => E.audio.tone({ f, dur: 0.18, type: 'sine', vol: 0.1, delay: i * 0.06 })); },
   };
 
   function buildSong() {
@@ -126,6 +318,7 @@
       meteors: [], bullets: [], beams: [], pending: [],
       score: 0, wave: 0, toSpawn: 0, spawnT: 0, spawnInterval: 1, clearT: -1, banner: 0,
       shieldFlash: 0, fireT: 0, dead: false, demoT: 0.5, aim: -Math.PI / 2, aimT: -Math.PI / 2, recoil: 0, planetRot: 0,
+      nova: 0, novaFx: null, novaHint: false,
     };
     parts.clear();
     floaters.clear();
@@ -226,6 +419,7 @@
       E.shake(2 + size * 6, 0.2);
     }
     if (byPlayer) {
+      chargeNova(m.score / 260);
       st.score += m.score;
       floaters.add('+' + m.score, m.x, m.y - m.r, { color: '#ffe8a0', size: 20 + size * 10, life: 0.7, vy: -50 });
       updateHud();
@@ -256,6 +450,53 @@
     parts.emit(0, 0, { count: 120, color: ['#5fd3ff', '#1f6fd1', '#3fd18a', '#ffffff', '#ffcf6b'], speed: [80, 700], life: [0.6, 1.6], size: [3, 8], shape: 'square', drag: 1.2 });
     parts.emit(0, 0, { count: 60, color: ['#fff', '#ffcf6b'], speed: [300, 1000], life: [0.3, 0.8], size: [2, 3], shape: 'spark', drag: 2 });
     E.gameOver(st.score, { delay: 1.5, html: `${E.t('wave')} ${st.wave}` });
+  }
+
+  // ------------------------------------------------------------------ nova
+  function chargeNova(amount) {
+    if (st.dead || st.novaFx) return;
+    const was = st.nova;
+    st.nova = Math.min(1, st.nova + amount);
+    if (was < 1 && st.nova >= 1 && E.state === 'playing') {
+      sfx.novaReady();
+      if (!st.novaHint) {
+        st.novaHint = true;
+        floaters.add(E.tc('novaReady'), 0, SHIELD_R + 70, { color: '#ffe066', size: 30, life: 2.2, vy: 0 });
+      }
+    }
+  }
+
+  function triggerNova(demo) {
+    if (st.nova < 1 || st.dead || st.novaFx) return;
+    st.nova = 0;
+    st.novaFx = { r: SHIELD_R, hit: new Set() };
+    st.shieldFlash = 1;
+    parts.emit(0, 0, { count: 60, color: ['#ffffff', '#ffe066', '#7ff3ff'], speed: [300, 900], life: [0.3, 0.7], size: [2, 3], shape: 'spark', drag: 1.5 });
+    if (!demo) {
+      sfx.nova();
+      E.shake(14, 0.4);
+    }
+  }
+
+  function stepNova(dt, demo) {
+    const fx = st.novaFx;
+    if (!fx) return;
+    fx.r += NOVA_SPEED * dt;
+    for (const m of st.meteors) {
+      if (m.dead || fx.hit.has(m.id)) continue;
+      const d = Math.hypot(m.x, m.y);
+      if (d > fx.r + m.r) continue;
+      fx.hit.add(m.id);
+      const nx = m.x / (d || 1), ny = m.y / (d || 1);
+      parts.emit(m.x, m.y, { count: 8, color: ['#ffe066', '#ffffff'], speed: [80, 300], angle: Math.atan2(ny, nx), spread: 1.4, life: [0.2, 0.45], size: [2, 3], shape: 'spark' });
+      damage(m, 3 + Math.floor(st.wave / 3), !demo);
+      if (m.dead) continue;
+      m.x += nx * 110;
+      m.y += ny * 110;
+      if (m.type === 'comet') m.rad += 110;
+      m.stun = 0.7;
+    }
+    if (fx.r > spawnD + 150) st.novaFx = null;
   }
 
   function nearestMeteor(maxD) {
@@ -305,9 +546,21 @@
         }
       }
     }
+    // nova
+    if (demo) {
+      st.nova = Math.min(1, st.nova + dt * 0.16);
+      if (st.nova >= 1 && st.meteors.filter((m) => Math.hypot(m.x, m.y) < spawnD * 0.55).length >= 3) triggerNova(true);
+    }
+    stepNova(dt, demo);
     // meteors
     for (const m of st.meteors) {
       if (m.dead) continue;
+      if (m.stun > 0) {
+        m.stun -= dt;
+        m.rot += m.vr * dt * 3;
+        m.flash = Math.max(0, m.flash - dt);
+        continue;
+      }
       if (m.type === 'comet') {
         m.rad -= m.speed * dt;
         m.theta += (m.tang / Math.max(60, m.rad)) * dt;
@@ -438,6 +691,40 @@
     ctx.fillStyle = shade;
     ctx.fillRect(-R, -R, R * 2, R * 2);
     ctx.restore();
+  }
+
+  function drawNova(ctx) {
+    if (st.dead) return;
+    // charge ring just outside the shield
+    const R0 = SHIELD_R + 14;
+    const full = st.nova >= 1;
+    ctx.save();
+    ctx.lineCap = 'round';
+    ctx.lineWidth = 6;
+    ctx.strokeStyle = 'rgba(255,255,255,0.08)';
+    ctx.beginPath(); ctx.arc(0, 0, R0, 0, TAU); ctx.stroke();
+    if (st.nova > 0) {
+      ctx.strokeStyle = full ? '#ffe066' : 'rgba(255,224,102,0.75)';
+      if (full) { ctx.shadowColor = '#ffe066'; ctx.shadowBlur = 14 + 8 * Math.sin(E.time * 8); }
+      ctx.beginPath(); ctx.arc(0, 0, R0, -Math.PI / 2, -Math.PI / 2 + TAU * st.nova); ctx.stroke();
+    }
+    ctx.restore();
+    const fx = st.novaFx;
+    if (fx) {
+      const fade = Math.max(0, 1 - (fx.r - SHIELD_R) / (spawnD + 150 - SHIELD_R));
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      const g = ctx.createRadialGradient(0, 0, Math.max(0, fx.r - 70), 0, 0, fx.r);
+      g.addColorStop(0, 'rgba(127,243,255,0)');
+      g.addColorStop(0.75, `rgba(127,243,255,${0.22 * fade})`);
+      g.addColorStop(1, `rgba(255,255,255,${0.6 * fade})`);
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(0, 0, fx.r, 0, TAU); ctx.fill();
+      ctx.strokeStyle = `rgba(255,255,255,${0.9 * fade})`;
+      ctx.lineWidth = 6;
+      ctx.beginPath(); ctx.arc(0, 0, fx.r, 0, TAU); ctx.stroke();
+      ctx.restore();
+    }
   }
 
   function drawShield(ctx) {
@@ -619,6 +906,7 @@
     ctx.save();
     ctx.translate(W / 2 + E.sx, H / 2 + E.sy);
     ctx.scale(zoom, zoom);
+    drawNova(ctx);
     drawShield(ctx);
     drawPlanet(ctx);
     drawTurret(ctx);
@@ -655,7 +943,25 @@
     if (w.x * w.x + w.y * w.y > 64) st.aimT = Math.atan2(w.y, w.x);
   }
 
+  function updateNovaBtn() {
+    if (!novaBtn) return;
+    const show = E.state === 'playing' && !st.dead;
+    const v = show ? Math.round(st.nova * 100) : -1;
+    if (v === novaShown) return;
+    novaShown = v;
+    novaBtn.style.display = show ? '' : 'none';
+    novaBtn.style.setProperty('--p', Math.max(0, v) + '%');
+    novaBtn.classList.toggle('og-ready', v >= 100);
+  }
+
   const CARD_CSS = `
+.og-nova{position:fixed;right:calc(env(safe-area-inset-right,0px) + 18px);bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:6;width:clamp(64px,13vmin,92px);height:clamp(64px,13vmin,92px);border:0;border-radius:50%;padding:0;cursor:pointer;touch-action:manipulation;color:#1a1400;font-size:clamp(26px,6vmin,40px);background:conic-gradient(#ffe066 var(--p,0%),rgba(255,255,255,.12) 0);display:flex;align-items:center;justify-content:center;opacity:.6;transition:opacity .2s,transform .1s}
+.og-nova::before{content:'';position:absolute;inset:6px;border-radius:50%;background:#0b0a22}
+.og-nova span{position:relative;filter:grayscale(1) brightness(1.6)}
+.og-nova.og-ready{opacity:1;animation:og-pulse .8s ease-in-out infinite alternate}
+.og-nova.og-ready span{filter:none}
+.og-nova:active{transform:scale(.92)}
+@keyframes og-pulse{from{box-shadow:0 0 0 0 rgba(255,224,102,.6)}to{box-shadow:0 0 26px 6px rgba(255,224,102,.55)}}
 .og-cards{display:flex;gap:clamp(8px,2vmin,16px);justify-content:center;flex-wrap:wrap;margin-top:4px}
 .og-card{font:inherit;color:#fff;width:clamp(100px,27vmin,190px);padding:clamp(10px,2.4vmin,18px) 8px;border-radius:18px;border:2px solid rgba(255,255,255,.16);background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.04));cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;touch-action:manipulation;transition:transform .12s,border-color .12s,background .12s}
 .og-card:hover{transform:translateY(-4px);border-color:var(--accent);background:linear-gradient(180deg,rgba(127,243,255,.22),rgba(255,255,255,.05))}
@@ -671,6 +977,13 @@
       const s = document.createElement('style');
       s.textContent = CARD_CSS;
       document.head.appendChild(s);
+      novaBtn = document.createElement('button');
+      novaBtn.className = 'og-nova';
+      novaBtn.setAttribute('aria-label', 'Nova');
+      novaBtn.innerHTML = '<span>⚡</span>';
+      novaBtn.style.display = 'none';
+      novaBtn.addEventListener('pointerdown', (e) => { e.preventDefault(); e.stopPropagation(); if (E.state === 'playing' && E.inputEnabled) triggerNova(false); });
+      document.body.appendChild(novaBtn);
       initScenery();
       newRun();
     },
@@ -693,16 +1006,19 @@
         sim(dt, false);
         if (!st.dead) waveFlow(dt);
       } else if (E.state === 'title') {
+        st.fireRate = 2.6; // the attract-mode cannon is lazier so meteors get close
         st.demoT -= dt;
-        if (st.demoT <= 0 && st.meteors.length < 5) { spawnMeteor(Math.random() < 0.3 ? 'small' : 'rock'); st.demoT = 1.0; }
+        if (st.demoT <= 0 && st.meteors.length < 9) { spawnMeteor(E.choice(['small', 'rock', 'rock', 'big', 'comet'])); st.demoT = 0.45; }
         sim(dt, true);
       } else if (E.state === 'over') {
         st.planetRot += dt * 9;
       }
+      updateNovaBtn();
     },
     render,
     pointerDown(x, y) { setAim(x, y); },
     pointerMove(x, y) { if (E.pointer.type === 'mouse' || E.pointer.down) setAim(x, y); },
+    keyDown(code) { if (code === 'Space' || code === 'KeyE' || code === 'KeyQ' || code === 'ArrowUp' || code === 'KeyW') triggerNova(false); },
   };
 
   E.init(game, {
